@@ -30,7 +30,15 @@
       image: 'assets/images/PhotoHunt.jpg',
       images: [
         'assets/images/PhotoHunt.jpg',
-        'assets/images/PhotoHunt (2).jpg'
+        'assets/images/Photohunt Beranda 2 (1).jpg',
+        'assets/images/Photohunt Beranda 2 (2).jpg',
+        'assets/images/Photohunt Beranda 2 (3).jpg',
+        'assets/images/Photohunt Beranda 2 (4).jpg',
+        'assets/images/Photohunt Beranda 2 (5).jpg',
+        'assets/images/Photohunt Beranda 2 (6).jpg',
+        'assets/images/Photohunt Beranda 2 (7).jpg',
+        'assets/images/Photohunt Beranda 2 (8).jpg',
+        'assets/images/Photohunt Riwayat Reservasi.jpg'
       ],
       imageAlt: 'Pratinjau proyek PhotoHunt',
       categories: ['UI/UX Design', 'Rekayasa Perangkat Lunak'],
