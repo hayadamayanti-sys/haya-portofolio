@@ -62,6 +62,8 @@
         'assets/images/MUA Booking Website & Smart Suitcase.jpg',
         'assets/images/MUA Booking Website & Smart Suitcase (2).jpg'
       ],
+      liveUrl: 'https://nichanissamua.vercel.app/',
+      liveLabel: 'Kunjungi Website MUA Booking',
       imageAlt: 'Pratinjau proyek MUA Booking Website dan Smart Suitcase',
       categories: ['Web Development', 'Innovation & Technology'],
       role: 'Web Development, Product & Prototype Development (Team Project)',
