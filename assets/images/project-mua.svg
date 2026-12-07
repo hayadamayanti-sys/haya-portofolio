@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F7EFE8"/>
+  <circle cx="620" cy="130" r="120" fill="#E8B7B0" fill-opacity="0.45"/>
+  <circle cx="160" cy="400" r="90" fill="#D6B77A" fill-opacity="0.25"/>
+
+  <!-- Desktop Browser Frame -->
+  <rect x="96" y="72" width="608" height="376" rx="20" fill="#FFFFFF" stroke="#D6B77A" stroke-width="1.5"/>
+  <rect x="96" y="72" width="608" height="40" rx="20" fill="#2B2020"/>
+  <rect x="96" y="96" width="608" height="16" fill="#2B2020"/>
+  <circle cx="122" cy="92" r="5" fill="#A63A3A"/>
+  <circle cx="139" cy="92" r="5" fill="#D6B77A"/>
+  <circle cx="156" cy="92" r="5" fill="#E8B7B0"/>
+  <rect x="260" y="84" width="280" height="16" rx="8" fill="#F7EFE8" fill-opacity="0.14"/>
+
+  <!-- Editorial Split Hero inside browser -->
+  <rect x="132" y="142" width="260" height="270" rx="14" fill="#821616"/>
+  <rect x="156" y="168" width="90" height="16" rx="8" fill="#D6B77A" fill-opacity="0.28"/>
+  <rect x="168" y="173" width="66" height="6" rx="3" fill="#D6B77A"/>
+  <rect x="156" y="204" width="188" height="16" rx="4" fill="#F7EFE8"/>
+  <rect x="156" y="230" width="144" height="16" rx="4" fill="#F7EFE8"/>
+  <rect x="156" y="264" width="196" height="7" rx="3.5" fill="#E8B7B0"/>
+  <rect x="156" y="279" width="164" height="7" rx="3.5" fill="#E8B7B0"/>
+  <!-- CTA buttons -->
+  <rect x="156" y="314" width="104" height="34" rx="17" fill="#D6B77A"/>
+  <rect x="176" y="328" width="64" height="6" rx="3" fill="#2B2020"/>
+  <rect x="270" y="314" width="92" height="34" rx="17" stroke="#F7EFE8" stroke-width="1.5"/>
+
+  <!-- Portfolio Gallery Cards Right -->
+  <rect x="416" y="142" width="122" height="126" rx="12" fill="#E8B7B0" fill-opacity="0.55"/>
+  <circle cx="477" cy="192" r="24" fill="#821616" fill-opacity="0.85"/>
+  <path d="M477 175C484 185 489 194 477 209C465 194 470 185 477 175Z" fill="#D6B77A"/>
+  <rect x="434" y="236" width="86" height="8" rx="4" fill="#2B2020"/>
+
+  <rect x="552" y="142" width="116" height="126" rx="12" fill="#F7EFE8" stroke="#D6B77A"/>
+  <rect x="572" y="164" width="76" height="58" rx="8" fill="#A63A3A"/>
+  <circle cx="610" cy="193" r="14" stroke="#F7EFE8" stroke-width="2.5"/>
+  <rect x="572" y="236" width="76" height="8" rx="4" fill="#2B2020"/>
+
+  <!-- Consultation & Booking Calendar Bar -->
+  <rect x="416" y="286" width="252" height="126" rx="12" fill="#FDF9F5" stroke="#E8B7B0" stroke-width="1.5"/>
+  <rect x="436" y="306" width="110" height="9" rx="4.5" fill="#2B2020"/>
+  <rect x="436" y="328" width="40" height="36" rx="8" fill="#F7EFE8" stroke="#E8B7B0"/>
+  <rect x="484" y="328" width="40" height="36" rx="8" fill="#821616"/>
+  <rect x="532" y="328" width="40" height="36" rx="8" fill="#F7EFE8" stroke="#E8B7B0"/>
+  <rect x="580" y="328" width="68" height="36" rx="8" fill="#D6B77A"/>
+  <rect x="436" y="378" width="160" height="8" rx="4" fill="#2B2020" fill-opacity="0.35"/>
+</svg>

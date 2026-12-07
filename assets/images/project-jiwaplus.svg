@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7EFE8"/>
+      <stop offset="1" stop-color="#EFE0D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg1)"/>
+  <!-- Subtle architectural grid -->
+  <path d="M80 0V520M240 0V520M560 0V520M720 0V520" stroke="#821616" stroke-opacity="0.06" stroke-width="1"/>
+  <path d="M0 100H800M0 420H800" stroke="#821616" stroke-opacity="0.06" stroke-width="1"/>
+  <!-- Decorative circles -->
+  <circle cx="660" cy="110" r="88" fill="#E8B7B0" fill-opacity="0.45"/>
+  <circle cx="150" cy="410" r="64" fill="#D6B77A" fill-opacity="0.28"/>
+
+  <!-- Left Phone: Order Flow -->
+  <rect x="148" y="62" width="224" height="396" rx="28" fill="#2B2020"/>
+  <rect x="158" y="72" width="204" height="376" rx="20" fill="#FDF9F5"/>
+  <rect x="232" y="82" width="56" height="6" rx="3" fill="#2B2020" fill-opacity="0.18"/>
+  <!-- App header -->
+  <rect x="174" y="102" width="172" height="54" rx="14" fill="#821616"/>
+  <circle cx="198" cy="129" r="13" fill="#D6B77A"/>
+  <path d="M193 127C193 123 203 123 203 127V132C203 134 201 136 198 136C195 136 193 134 193 132V127Z" fill="#821616"/>
+  <rect x="220" y="118" width="84" height="8" rx="4" fill="#F7EFE8"/>
+  <rect x="220" y="132" width="54" height="6" rx="3" fill="#E8B7B0"/>
+
+  <!-- Order item cards -->
+  <rect x="174" y="170" width="172" height="62" rx="12" fill="#F7EFE8" stroke="#E8B7B0"/>
+  <rect x="186" y="182" width="38" height="38" rx="10" fill="#A63A3A"/>
+  <circle cx="205" cy="201" r="10" fill="#F7EFE8" fill-opacity="0.88"/>
+  <rect x="234" y="186" width="78" height="8" rx="4" fill="#2B2020"/>
+  <rect x="234" y="200" width="52" height="6" rx="3" fill="#2B2020" fill-opacity="0.45"/>
+  <rect x="234" y="212" width="36" height="6" rx="3" fill="#821616"/>
+
+  <rect x="174" y="244" width="172" height="62" rx="12" fill="#F7EFE8" stroke="#E8B7B0"/>
+  <rect x="186" y="256" width="38" height="38" rx="10" fill="#D6B77A"/>
+  <circle cx="205" cy="275" r="10" fill="#2B2020" fill-opacity="0.8"/>
+  <rect x="234" y="260" width="86" height="8" rx="4" fill="#2B2020"/>
+  <rect x="234" y="274" width="60" height="6" rx="3" fill="#2B2020" fill-opacity="0.45"/>
+  <rect x="234" y="286" width="42" height="6" rx="3" fill="#821616"/>
+
+  <!-- Service selector & CTA -->
+  <rect x="174" y="320" width="82" height="30" rx="8" fill="#821616"/>
+  <rect x="191" y="332" width="48" height="6" rx="3" fill="#F7EFE8"/>
+  <rect x="264" y="320" width="82" height="30" rx="8" fill="#EFE0D5" stroke="#D6B77A"/>
+  <rect x="282" y="332" width="46" height="6" rx="3" fill="#2B2020" fill-opacity="0.65"/>
+
+  <rect x="174" y="388" width="172" height="40" rx="12" fill="#821616"/>
+  <rect x="218" y="405" width="84" height="6" rx="3" fill="#F7EFE8"/>
+
+  <!-- Right Floating Card: Service Rating System -->
+  <rect x="412" y="106" width="250" height="170" rx="18" fill="#FFFFFF" stroke="#E8B7B0" stroke-width="1.5"/>
+  <rect x="434" y="128" width="96" height="22" rx="11" fill="#821616" fill-opacity="0.1"/>
+  <rect x="448" y="136" width="68" height="6" rx="3" fill="#821616"/>
+  <rect x="434" y="164" width="170" height="10" rx="5" fill="#2B2020"/>
+  <rect x="434" y="182" width="136" height="7" rx="3.5" fill="#2B2020" fill-opacity="0.45"/>
+  <!-- 5 Gold Stars -->
+  <g fill="#D6B77A">
+    <path d="M446 208L449.5 215.2L457.4 216.3L451.7 221.9L453 229.8L446 226.1L439 229.8L440.3 221.9L434.6 216.3L442.5 215.2L446 208Z"/>
+    <path d="M476 208L479.5 215.2L487.4 216.3L481.7 221.9L483 229.8L476 226.1L469 229.8L470.3 221.9L464.6 216.3L472.5 215.2L476 208Z"/>
+    <path d="M506 208L509.5 215.2L517.4 216.3L511.7 221.9L513 229.8L506 226.1L499 229.8L500.3 221.9L494.6 216.3L502.5 215.2L506 208Z"/>
+    <path d="M536 208L539.5 215.2L547.4 216.3L541.7 221.9L543 229.8L536 226.1L529 229.8L530.3 221.9L524.6 216.3L532.5 215.2L536 208Z"/>
+    <path d="M566 208L569.5 215.2L577.4 216.3L571.7 221.9L573 229.8L566 226.1L559 229.8L560.3 221.9L554.6 216.3L562.5 215.2L566 208Z"/>
+  </g>
+  <rect x="434" y="246" width="206" height="12" rx="6" fill="#F7EFE8"/>
+  <rect x="434" y="246" width="164" height="12" rx="6" fill="#A63A3A"/>
+
+  <!-- Bottom Right Card: System Flow Diagram -->
+  <rect x="412" y="298" width="250" height="124" rx="18" fill="#2B2020"/>
+  <rect x="434" y="318" width="60" height="32" rx="8" fill="#821616"/>
+  <rect x="508" y="318" width="60" height="32" rx="8" fill="#A63A3A"/>
+  <rect x="582" y="318" width="60" height="32" rx="8" fill="#D6B77A"/>
+  <path d="M494 334H508M568 334H582" stroke="#F7EFE8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="434" y="368" width="120" height="8" rx="4" fill="#F7EFE8"/>
+  <rect x="434" y="384" width="180" height="6" rx="3" fill="#E8B7B0" fill-opacity="0.7"/>
+</svg>

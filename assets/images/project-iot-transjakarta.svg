@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#2B2020"/>
+  <!-- Subtle technical map grid -->
+  <path d="M0 104H800M0 208H800M0 312H800M0 416H800" stroke="#F7EFE8" stroke-opacity="0.06"/>
+  <path d="M160 0V520M320 0V520M480 0V520M640 0V520" stroke="#F7EFE8" stroke-opacity="0.06"/>
+
+  <!-- Road & Corridor Representation -->
+  <path d="M60 390C200 390 260 220 420 220C560 220 620 130 740 130" stroke="#F7EFE8" stroke-opacity="0.16" stroke-width="54" stroke-linecap="round"/>
+  <path d="M60 390C200 390 260 220 420 220C560 220 620 130 740 130" stroke="#D6B77A" stroke-width="3" stroke-dasharray="14 14" stroke-linecap="round"/>
+
+  <!-- Sensor Radar Pulse on Detected Road Anomaly -->
+  <circle cx="386" cy="226" r="76" stroke="#A63A3A" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="386" cy="226" r="50" stroke="#E8B7B0" stroke-opacity="0.65" stroke-width="2"/>
+  <circle cx="386" cy="226" r="22" fill="#821616" stroke="#D6B77A" stroke-width="3"/>
+  <circle cx="386" cy="226" r="7" fill="#F7EFE8"/>
+
+  <!-- Bus Unit Stylized Card -->
+  <rect x="136" y="254" width="136" height="70" rx="14" fill="#821616" stroke="#D6B77A" stroke-width="2"/>
+  <rect x="152" y="268" width="44" height="22" rx="5" fill="#F7EFE8"/>
+  <rect x="204" y="268" width="52" height="22" rx="5" fill="#E8B7B0"/>
+  <circle cx="166" cy="326" r="10" fill="#D6B77A"/>
+  <circle cx="242" cy="326" r="10" fill="#D6B77A"/>
+  <!-- Sensor wave from bus to road -->
+  <path d="M272 288L356 238" stroke="#D6B77A" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <!-- Telemetry Panel Right -->
+  <rect x="494" y="268" width="236" height="178" rx="18" fill="#F7EFE8"/>
+  <rect x="518" y="292" width="110" height="18" rx="9" fill="#821616"/>
+  <rect x="534" y="298" width="78" height="6" rx="3" fill="#F7EFE8"/>
+  <!-- Waveform graph -->
+  <rect x="518" y="326" width="188" height="58" rx="10" fill="#EFE0D5"/>
+  <path d="M530 364L554 364L568 354L582 368L598 338L614 374L628 358L652 362L692 362" stroke="#821616" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="518" y="400" width="96" height="8" rx="4" fill="#2B2020"/>
+  <rect x="518" y="416" width="144" height="6" rx="3" fill="#2B2020" fill-opacity="0.45"/>
+
+  <!-- Top Left Status Chip -->
+  <rect x="70" y="72" width="214" height="56" rx="14" fill="#3B2D2D" stroke="#D6B77A" stroke-opacity="0.5"/>
+  <circle cx="98" cy="100" r="8" fill="#D6B77A"/>
+  <rect x="118" y="90" width="124" height="8" rx="4" fill="#F7EFE8"/>
+  <rect x="118" y="106" width="84" height="6" rx="3" fill="#E8B7B0"/>
+</svg>

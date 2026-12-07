@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F7EFE8"/>
+  <path d="M0 160H800M0 360H800M220 0V520M580 0V520" stroke="#821616" stroke-opacity="0.06"/>
+  <circle cx="400" cy="260" r="185" fill="#E8B7B0" fill-opacity="0.28"/>
+
+  <!-- Smart Suitcase Illustration Left-Center -->
+  <!-- Handle -->
+  <path d="M222 140V88C222 78 230 70 240 70H320C330 70 338 78 338 88V140" stroke="#2B2020" stroke-width="10" stroke-linecap="round"/>
+  <rect x="242" y="76" width="76" height="16" rx="8" fill="#821616"/>
+  <!-- Suitcase Body -->
+  <rect x="176" y="138" width="208" height="278" rx="28" fill="#821616"/>
+  <rect x="192" y="154" width="176" height="246" rx="18" stroke="#D6B77A" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Ribbed texture lines -->
+  <path d="M214 188V366M250 188V366M280 188V366M310 188V366M346 188V366" stroke="#A63A3A" stroke-width="4" stroke-linecap="round"/>
+  <!-- Smart Lock & Indicator Module -->
+  <rect x="236" y="232" width="88" height="74" rx="14" fill="#2B2020" stroke="#D6B77A" stroke-width="2"/>
+  <circle cx="280" cy="260" r="13" stroke="#D6B77A" stroke-width="2.5"/>
+  <circle cx="280" cy="260" r="5" fill="#D6B77A"/>
+  <rect x="256" y="286" width="48" height="6" rx="3" fill="#E8B7B0"/>
+  <!-- Wheels -->
+  <circle cx="206" cy="426" r="16" fill="#2B2020"/>
+  <circle cx="206" cy="426" r="6" fill="#D6B77A"/>
+  <circle cx="354" cy="426" r="16" fill="#2B2020"/>
+  <circle cx="354" cy="426" r="6" fill="#D6B77A"/>
+
+  <!-- Connected Companion Interface Card Right -->
+  <rect x="434" y="120" width="246" height="284" rx="22" fill="#FFFFFF" stroke="#E8B7B0" stroke-width="1.5"/>
+  <rect x="458" y="146" width="112" height="20" rx="10" fill="#821616" fill-opacity="0.1"/>
+  <rect x="472" y="153" width="84" height="6" rx="3" fill="#821616"/>
+
+  <!-- Weight & Status Rings -->
+  <circle cx="512" cy="224" r="36" stroke="#F7EFE8" stroke-width="10"/>
+  <path d="M512 188A36 36 0 1 1 482 244" stroke="#821616" stroke-width="10" stroke-linecap="round"/>
+  <rect x="498" y="220" width="28" height="8" rx="4" fill="#2B2020"/>
+
+  <rect x="568" y="198" width="84" height="10" rx="5" fill="#2B2020"/>
+  <rect x="568" y="218" width="64" height="7" rx="3.5" fill="#2B2020" fill-opacity="0.45"/>
+  <rect x="568" y="234" width="76" height="16" rx="8" fill="#D6B77A"/>
+
+  <!-- Toggle features -->
+  <rect x="458" y="284" width="198" height="42" rx="12" fill="#F7EFE8"/>
+  <rect x="474" y="301" width="90" height="8" rx="4" fill="#2B2020"/>
+  <rect x="606" y="294" width="36" height="20" rx="10" fill="#821616"/>
+  <circle cx="632" cy="304" r="7" fill="#F7EFE8"/>
+
+  <rect x="458" y="338" width="198" height="42" rx="12" fill="#2B2020"/>
+  <rect x="474" y="355" width="106" height="8" rx="4" fill="#F7EFE8"/>
+  <circle cx="630" cy="359" r="8" fill="#D6B77A"/>
+</svg>

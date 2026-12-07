@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F7EFE8"/>
+  <circle cx="170" cy="140" r="110" fill="#E8B7B0" fill-opacity="0.4"/>
+  <circle cx="640" cy="390" r="95" fill="#D6B77A" fill-opacity="0.28"/>
+
+  <!-- Viewfinder frame -->
+  <path d="M96 92V68H120M704 92V68H680M96 428V452H120M704 428V452H680" stroke="#821616" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Center Photo Booth App Screen -->
+  <rect x="278" y="54" width="244" height="412" rx="30" fill="#2B2020"/>
+  <rect x="288" y="64" width="224" height="392" rx="22" fill="#FDF9F5"/>
+
+  <!-- Camera Studio Preview -->
+  <rect x="304" y="92" width="192" height="128" rx="16" fill="#821616"/>
+  <circle cx="400" cy="156" r="38" stroke="#F7EFE8" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="400" cy="156" r="24" fill="#2B2020"/>
+  <circle cx="400" cy="156" r="14" fill="#D6B77A"/>
+  <circle cx="406" cy="150" r="4" fill="#F7EFE8"/>
+  <rect x="320" y="106" width="44" height="14" rx="7" fill="#E8B7B0"/>
+
+  <!-- Booking slots -->
+  <rect x="304" y="236" width="90" height="8" rx="4" fill="#2B2020"/>
+  <rect x="304" y="256" width="58" height="34" rx="8" fill="#821616"/>
+  <rect x="316" y="270" width="34" height="6" rx="3" fill="#F7EFE8"/>
+  <rect x="370" y="256" width="58" height="34" rx="8" fill="#F7EFE8" stroke="#D6B77A"/>
+  <rect x="382" y="270" width="34" height="6" rx="3" fill="#2B2020" fill-opacity="0.6"/>
+  <rect x="436" y="256" width="60" height="34" rx="8" fill="#F7EFE8" stroke="#E8B7B0"/>
+  <rect x="449" y="270" width="34" height="6" rx="3" fill="#2B2020" fill-opacity="0.6"/>
+
+  <!-- Payment & Partner Chat -->
+  <rect x="304" y="306" width="192" height="58" rx="12" fill="#F7EFE8" stroke="#E8B7B0"/>
+  <circle cx="328" cy="335" r="13" fill="#D6B77A"/>
+  <rect x="350" y="324" width="94" height="8" rx="4" fill="#2B2020"/>
+  <rect x="350" y="338" width="68" height="6" rx="3" fill="#A63A3A"/>
+
+  <rect x="304" y="382" width="192" height="44" rx="12" fill="#821616"/>
+  <rect x="356" y="401" width="88" height="6" rx="3" fill="#F7EFE8"/>
+
+  <!-- Floating Photo Strip Left -->
+  <rect x="116" y="154" width="128" height="214" rx="14" fill="#FFFFFF" stroke="#E8B7B0" stroke-width="1.5" transform="rotate(-6 180 261)"/>
+  <rect x="132" y="172" width="96" height="52" rx="8" fill="#E8B7B0" transform="rotate(-6 180 261)"/>
+  <rect x="132" y="234" width="96" height="52" rx="8" fill="#D6B77A" fill-opacity="0.7" transform="rotate(-6 180 261)"/>
+  <rect x="132" y="296" width="96" height="52" rx="8" fill="#A63A3A" fill-opacity="0.85" transform="rotate(-6 180 261)"/>
+
+  <!-- Floating Chat & History Card Right -->
+  <rect x="554" y="144" width="142" height="96" rx="16" fill="#2B2020"/>
+  <rect x="572" y="164" width="76" height="18" rx="9" fill="#821616"/>
+  <rect x="598" y="192" width="80" height="22" rx="11" fill="#F7EFE8"/>
+  <circle cx="578" cy="203" r="8" fill="#D6B77A"/>
+
+  <rect x="554" y="264" width="142" height="86" rx="16" fill="#FFFFFF" stroke="#D6B77A" stroke-width="1.5"/>
+  <rect x="574" y="286" width="84" height="8" rx="4" fill="#2B2020"/>
+  <rect x="574" y="302" width="102" height="6" rx="3" fill="#2B2020" fill-opacity="0.4"/>
+  <rect x="574" y="320" width="54" height="14" rx="7" fill="#821616"/>
+</svg>

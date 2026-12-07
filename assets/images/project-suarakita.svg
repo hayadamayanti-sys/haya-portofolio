@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F7EFE8"/>
+  <circle cx="180" cy="120" r="105" fill="#E8B7B0" fill-opacity="0.45"/>
+  <circle cx="650" cy="400" r="95" fill="#D6B77A" fill-opacity="0.28"/>
+
+  <!-- Mobile Prototype Left -->
+  <rect x="136" y="58" width="232" height="404" rx="30" fill="#2B2020"/>
+  <rect x="146" y="68" width="212" height="384" rx="22" fill="#FDF9F5"/>
+  <rect x="164" y="96" width="176" height="64" rx="14" fill="#821616"/>
+  <rect x="180" y="114" width="106" height="9" rx="4.5" fill="#F7EFE8"/>
+  <rect x="180" y="130" width="136" height="6" rx="3" fill="#E8B7B0"/>
+
+  <!-- 4 Category Tiles -->
+  <rect x="164" y="176" width="82" height="72" rx="12" fill="#F7EFE8" stroke="#E8B7B0" stroke-width="1.5"/>
+  <circle cx="186" cy="198" r="10" fill="#821616"/>
+  <rect x="176" y="220" width="54" height="7" rx="3.5" fill="#2B2020"/>
+
+  <rect x="258" y="176" width="82" height="72" rx="12" fill="#F7EFE8" stroke="#D6B77A" stroke-width="1.5"/>
+  <circle cx="280" cy="198" r="10" fill="#D6B77A"/>
+  <rect x="270" y="220" width="54" height="7" rx="3.5" fill="#2B2020"/>
+
+  <rect x="164" y="260" width="82" height="72" rx="12" fill="#F7EFE8" stroke="#D6B77A" stroke-width="1.5"/>
+  <circle cx="186" cy="282" r="10" fill="#A63A3A"/>
+  <rect x="176" y="304" width="54" height="7" rx="3.5" fill="#2B2020"/>
+
+  <rect x="258" y="260" width="82" height="72" rx="12" fill="#821616"/>
+  <path d="M280 274L290 279V287C290 293 285.5 298 280 300C274.5 298 270 293 270 287V279L280 274Z" fill="#D6B77A"/>
+  <rect x="270" y="304" width="54" height="7" rx="3.5" fill="#F7EFE8"/>
+
+  <!-- Anonymous Identity Toggle -->
+  <rect x="164" y="348" width="176" height="44" rx="12" fill="#2B2020"/>
+  <rect x="180" y="366" width="96" height="7" rx="3.5" fill="#F7EFE8"/>
+  <rect x="292" y="360" width="36" height="20" rx="10" fill="#D6B77A"/>
+  <circle cx="318" cy="370" r="7" fill="#2B2020"/>
+
+  <rect x="164" y="404" width="176" height="32" rx="10" fill="#821616"/>
+
+  <!-- Right Floating Privacy & Report Card -->
+  <rect x="412" y="108" width="256" height="162" rx="18" fill="#FFFFFF" stroke="#E8B7B0" stroke-width="1.5"/>
+  <circle cx="456" cy="154" r="22" fill="#821616"/>
+  <path d="M456 141L467 146V154C467 161 462 166 456 168C450 166 445 161 445 154V146L456 141Z" fill="#F7EFE8"/>
+  <rect x="492" y="142" width="142" height="10" rx="5" fill="#2B2020"/>
+  <rect x="492" y="160" width="106" height="7" rx="3.5" fill="#A63A3A"/>
+  <rect x="434" y="196" width="212" height="52" rx="12" fill="#F7EFE8"/>
+  <rect x="450" y="212" width="164" height="7" rx="3.5" fill="#2B2020" fill-opacity="0.65"/>
+  <rect x="450" y="226" width="120" height="7" rx="3.5" fill="#2B2020" fill-opacity="0.4"/>
+
+  <!-- Aspiration Flow Card -->
+  <rect x="412" y="294" width="256" height="122" rx="18" fill="#821616"/>
+  <rect x="434" y="318" width="94" height="20" rx="10" fill="#D6B77A"/>
+  <rect x="448" y="325" width="66" height="6" rx="3" fill="#2B2020"/>
+  <rect x="434" y="354" width="190" height="8" rx="4" fill="#F7EFE8"/>
+  <rect x="434" y="372" width="150" height="7" rx="3.5" fill="#E8B7B0"/>
+  <rect x="434" y="390" width="110" height="7" rx="3.5" fill="#E8B7B0" fill-opacity="0.7"/>
+</svg>

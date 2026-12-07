@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haya Damayanti — Portofolio Teknik Informatika &amp; UI/UX Design</title>
+    <meta name="description" content="Portofolio profesional Haya Damayanti, mahasiswa Teknik Informatika Universitas Paramadina dengan ketertarikan pada UI/UX Design, pengembangan aplikasi, IoT, dan Cybersecurity." />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#home">Lewati ke konten utama</a>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Interactive Ambient Background -->
+    <div class="ambient-bg" id="ambientBg" aria-hidden="true">
+        <div class="ambient-orb ambient-orb-1" data-parallax="0.14"></div>
+        <div class="ambient-orb ambient-orb-2" data-parallax="-0.1"></div>
+        <div class="ambient-orb ambient-orb-3" data-parallax="0.08"></div>
+        <div class="ambient-ring ambient-ring-1" data-parallax="-0.06"></div>
+        <div class="ambient-ring ambient-ring-2" data-parallax="0.12"></div>
+        <div class="ambient-cursor" id="ambientCursor"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="site-header" id="siteHeader">
+        <nav class="navbar container" aria-label="Navigasi Utama">
+            <a href="#home" class="brand" aria-label="Beranda Haya Damayanti">
+                <span class="brand-mark" aria-hidden="true">HD</span>
+                <span class="brand-text">
+          <span class="brand-name">Haya Damayanti</span>
+                <span class="brand-sub">Informatics Portfolio</span>
+                </span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+                <li><a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a></li>
+            </ul>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+        </nav>
+
+        <!-- Mobile Navigation Drawer -->
+        <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+            <ul class="mobile-nav-list">
+                <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+                <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a></li>
+                <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <canvas class="butterfly-canvas butterfly-canvas-hero" id="heroButterflyCanvas" aria-hidden="true"></canvas>
+            <div class="hero-decor-grid" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-eyebrow reveal" data-delay="0">
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        <span>Teknik Informatika · Universitas Paramadina</span>
+                    </div>
+
+                    <h1 class="hero-title reveal" data-delay="80">
+                        Haya <span class="hero-title-accent">Damayanti</span>
+                    </h1>
+
+                    <p class="hero-lead reveal" data-delay="140">
+                        Mahasiswa Teknik Informatika Universitas Paramadina dengan ketertarikan pada
+                        <strong>UI/UX Design</strong>, pengembangan aplikasi, dan teknologi.
+                    </p>
+
+                    <ul class="hero-highlights reveal" data-delay="200">
+                        <li>
+                            <span class="highlight-marker" aria-hidden="true"></span>
+                            <span>Memiliki ketertarikan utama pada UI/UX Design untuk merancang solusi digital yang terstruktur.</span>
+                        </li>
+                        <li>
+                            <span class="highlight-marker" aria-hidden="true"></span>
+                            <span>Senang memahami kebutuhan pengguna dan menerjemahkannya ke dalam antarmuka yang jelas.</span>
+                        </li>
+                        <li>
+                            <span class="highlight-marker" aria-hidden="true"></span>
+                            <span>Aktif mempelajari pengembangan aplikasi, Internet of Things (IoT), dan Cybersecurity.</span>
+                        </li>
+                    </ul>
+
+                    <div class="hero-actions reveal" data-delay="260">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Lihat Proyek</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Hubungi Saya</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Editorial Profile Frame (Easy to replace with personal photo) -->
+                <div class="hero-visual reveal" data-delay="160">
+                    <div class="portrait-wrapper">
+                        <div class="portrait-orbit portrait-orbit-one" aria-hidden="true"></div>
+                        <div class="portrait-orbit portrait-orbit-two" aria-hidden="true"></div>
+
+                        <div class="portrait-card" id="portraitCard">
+                            <!--
+                PANDUAN MENGGANTI FOTO PROFIL:
+                Simpan foto pribadi Anda dengan nama "profile.jpg" di folder:
+                assets/images/profile.jpg
+                Foto akan otomatis tampil menggantikan kartu monogram ini.
+              -->
+                            <img src="assets/images/profile.jpg" alt="Foto profil Haya Damayanti" class="portrait-image is-hidden" id="portraitImage" />
+
+                            <div class="portrait-placeholder" id="portraitPlaceholder">
+                                <div class="placeholder-top">
+                                    <span class="placeholder-tag">Portfolio</span>
+                                </div>
+                                <div class="placeholder-monogram" aria-hidden="true">
+                                    <span>HD</span>
+                                </div>
+                                <div class="placeholder-info">
+                                    <p class="placeholder-name">Haya Damayanti</p>
+                                    <p class="placeholder-role">UI/UX Design &amp; Tech Enthusiast</p>
+                                    <p class="placeholder-hint">Slot Foto: <code>assets/images/profile.jpg</code></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">01 — Tentang Saya</span>
+                    <h2 class="section-title">Tentang Saya</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-narrative reveal" data-delay="80">
+                        <p class="about-paragraph">
+                            Saya adalah mahasiswa Teknik Informatika Universitas Paramadina yang memiliki ketertarikan pada
+                            <strong>UI/UX Design</strong>. Saya senang mempelajari bagaimana sebuah aplikasi atau website dirancang agar mudah digunakan dan mampu memenuhi kebutuhan penggunanya.
+                        </p>
+                        <p class="about-paragraph">
+                            Dalam proses belajar, saya juga mengembangkan kemampuan di bidang pengembangan aplikasi, Internet of Things (IoT), dan Cybersecurity. Melalui berbagai proyek perkuliahan dan kegiatan organisasi, saya mendapatkan pengalaman dalam bekerja sama, melakukan
+                            riset, menyusun ide, dan mengembangkan solusi.
+                        </p>
+
+                        <div class="about-cta-row">
+                            <a href="https://www.linkedin.com/in/haya-damayanti/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-maroon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+                                <span>Terhubung di LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="about-facts reveal" data-delay="160">
+                        <article class="fact-card">
+                            <span class="fact-label">Universitas</span>
+                            <h3 class="fact-value">Universitas Paramadina</h3>
+                            <p class="fact-meta">Program Studi Teknik Informatika</p>
+                        </article>
+
+                        <article class="fact-card">
+                            <span class="fact-label">Mulai Kuliah</span>
+                            <h3 class="fact-value">Angkatan 2024</h3>
+                            <p class="fact-meta">Mahasiswa Tahun Ketiga</p>
+                        </article>
+
+                        <article class="fact-card fact-card-accent">
+                            <span class="fact-label">Indeks Prestasi</span>
+                            <h3 class="fact-value">GPA 3.75 / 4.00</h3>
+                            <p class="fact-meta">Rekam akademik konsisten</p>
+                        </article>
+
+                        <article class="fact-card">
+                            <span class="fact-label">Fokus Ketertarikan</span>
+                            <h3 class="fact-value">UI/UX Design</h3>
+                            <p class="fact-meta">Riset pengguna, wireframing &amp; prototyping</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="projects-top">
+                    <div class="section-header reveal">
+                        <span class="section-eyebrow">02 — Portofolio Karya</span>
+                        <h2 class="section-title">Proyek Pilihan</h2>
+                        <p class="section-subtitle">
+                            Kumpulan proyek perancangan antarmuka, pengembangan web, inovasi teknologi, dan konsep IoT yang dikerjakan secara individu maupun tim.
+                        </p>
+                    </div>
+
+                    <!-- Interactive Category Filter -->
+                    <div class="project-filters reveal" data-delay="100" role="tablist" aria-label="Filter kategori proyek">
+                        <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              Semua <span class="filter-count">5</span>
+            </button>
+                        <button type="button" class="filter-btn" data-filter="uiux" role="tab" aria-selected="false">
+              UI/UX Design <span class="filter-count">3</span>
+            </button>
+                        <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+              Web Development <span class="filter-count">1</span>
+            </button>
+                        <button type="button" class="filter-btn" data-filter="iot-tech" role="tab" aria-selected="false">
+              IoT &amp; Inovasi <span class="filter-count">2</span>
+            </button>
+                    </div>
+                </div>
+
+                <!--
+          PANDUAN MENGGANTI FOTO PROYEK:
+          Simpan foto proyek Anda di folder assets/images/ lalu ganti nilai src="..."
+          pada tag <img> di masing-masing kartu proyek di bawah ini.
+          Modal detail proyek akan otomatis memakai foto yang sama.
+        -->
+                <!-- Project Cards Grid (Rendered & hydrated cleanly in HTML + JS) -->
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- 1. Jiwa+ Redesign -->
+                    <article class="project-card reveal" data-category="uiux" data-project-id="jiwaplus" data-gallery="assets/images/Redesign Jiwa+.jpg, assets/images/Redesign Jiwa+ (2).jpg">
+                        <div class="project-thumb">
+                            <img src="assets/images/Redesign Jiwa+.jpg" alt="Pratinjau proyek Jiwa+ Redesign" loading="lazy" />
+                            <div class="project-thumb-overlay">
+                                <span class="project-index">01</span>
+                                <span class="project-photo-count">2 Foto</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-categories">
+                                <span class="category-pill">UI/UX Design</span>
+                                <span class="category-pill category-pill-soft">Sistem Informasi Manajemen</span>
+                            </div>
+                            <h3 class="project-title">Jiwa+ Redesign</h3>
+                            <p class="project-desc">
+                                Perancangan ulang antarmuka dan dokumentasi sistem aplikasi Jiwa+ dengan fokus pada peningkatan pengalaman pengguna dalam proses pemesanan serta pemberian rating berdasarkan jenis layanan.
+                            </p>
+                            <div class="project-role">
+                                <span class="role-label">Kontribusi:</span>
+                                <span class="role-value">System Design &amp; Documentation</span>
+                            </div>
+                            <div class="project-tools">
+                                <span class="tool-tag">Figma</span>
+                                <span class="tool-tag">Draw.io</span>
+                                <span class="tool-tag">Microsoft Word</span>
+                                <span class="tool-tag">Canva</span>
+                            </div>
+                            <div class="project-card-footer">
+                                <button type="button" class="btn-details" data-open-project="jiwaplus">
+                  <span>View Details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. PhotoHunt -->
+                    <article class="project-card reveal" data-category="uiux" data-project-id="photohunt" data-gallery="assets/images/PhotoHunt.jpg, assets/images/PhotoHunt (2).jpg">
+                        <div class="project-thumb">
+                            <img src="assets/images/PhotoHunt.jpg" alt="Pratinjau proyek PhotoHunt" loading="lazy" />
+                            <div class="project-thumb-overlay">
+                                <span class="project-index">02</span>
+                                <span class="project-photo-count">2 Foto</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-categories">
+                                <span class="category-pill">UI/UX Design</span>
+                                <span class="category-pill category-pill-soft">Rekayasa Perangkat Lunak</span>
+                            </div>
+                            <h3 class="project-title">PhotoHunt</h3>
+                            <p class="project-desc">
+                                Perancangan aplikasi pemesanan photobooth dan photostudio yang membantu pengguna melakukan registrasi, reservasi, pembayaran, melihat riwayat pemesanan, pembatalan, berkomunikasi dengan Mitra, dan AI untuk mencari Photobooth dan Photostudio terdekat dari
+                                lokasi pengguna.
+                            </p>
+                            <div class="project-role">
+                                <span class="role-label">Kontribusi:</span>
+                                <span class="role-value">UI/UX Design dan perancangan fitur</span>
+                            </div>
+                            <div class="project-tools">
+                                <span class="tool-tag">Figma</span>
+                            </div>
+                            <div class="project-card-footer">
+                                <button type="button" class="btn-details" data-open-project="photohunt">
+                  <span>View Details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. MUA Booking Website & Smart Suitcase -->
+                    <article class="project-card reveal" data-category="web iot-tech" data-project-id="mua-smart-suitcase" data-gallery="assets/images/MUA Booking Website &amp; Smart Suitcase.jpg, assets/images/MUA Booking Website &amp; Smart Suitcase (2).jpg">
+                        <div class="project-thumb">
+                            <img src="assets/images/MUA Booking Website &amp; Smart Suitcase.jpg" alt="Pratinjau proyek MUA Booking Website &amp; Smart Suitcase" loading="lazy" />
+                            <div class="project-thumb-overlay">
+                                <span class="project-index">03</span>
+                                <span class="project-photo-count">2 Foto</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-categories">
+                                <span class="category-pill">Web Development</span>
+                                <span class="category-pill category-pill-soft">Innovation &amp; Technology</span>
+                            </div>
+                            <h3 class="project-title">MUA Booking Website &amp; Smart Suitcase</h3>
+                            <p class="project-desc">
+                                Pengembangan website jasa Makeup Artist untuk menampilkan portofolio, konsultasi, dan reservasi online yang terhubung dengan konsep serta prototipe koper pintar (Smart Suitcase) untuk pengalaman penggunaan yang lebih praktis.
+                            </p>
+                            <div class="project-role">
+                                <span class="role-label">Kontribusi:</span>
+                                <span class="role-value">Web Development, Product &amp; Prototype Development (Team Project)</span>
+                            </div>
+                            <div class="project-tools">
+                                <span class="tool-tag">HTML</span>
+                                <span class="tool-tag">CSS</span>
+                                <span class="tool-tag">JavaScript</span>
+                                <span class="tool-tag">GitHub</span>
+                                <span class="tool-tag">VS Code</span>
+                                <span class="tool-tag">AI Tools</span>
+                            </div>
+                            <div class="project-card-footer">
+                                <button type="button" class="btn-details" data-open-project="mua-smart-suitcase">
+                  <span>View Details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. IoT TransJakarta -->
+                    <article class="project-card reveal" data-category="iot-tech" data-project-id="iot-transjakarta" data-gallery="assets/images/IoT TransJakarta.jpg, assets/images/IoT TransJakarta (2).jpg">
+                        <div class="project-thumb">
+                            <img src="assets/images/IoT TransJakarta.jpg" alt="Pratinjau proyek IoT TransJakarta" loading="lazy" />
+                            <div class="project-thumb-overlay">
+                                <span class="project-index">04</span>
+                                <span class="project-photo-count">2 Foto</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-categories">
+                                <span class="category-pill">Internet of Things</span>
+                            </div>
+                            <h3 class="project-title">IoT TransJakarta</h3>
+                            <p class="project-desc">
+                                Pengembangan konsep pemanfaatan teknologi sensor untuk mendeteksi kondisi jalan berlubang dan mendukung pemantauan permasalahan transportasi.
+                            </p>
+                            <div class="project-role">
+                                <span class="role-label">Kontribusi:</span>
+                                <span class="role-value">Konsep, desain contoh, dan dokumentasi proyek secara mandiri</span>
+                            </div>
+                            <div class="project-tools">
+                                <span class="tool-tag">Konsep Sensor IoT</span>
+                                <span class="tool-tag">Desain Contoh</span>
+                                <span class="tool-tag">Dokumentasi</span>
+                            </div>
+                            <div class="project-card-footer">
+                                <button type="button" class="btn-details" data-open-project="iot-transjakarta">
+                  <span>View Details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. SuaraKita UP! -->
+                    <article class="project-card reveal" data-category="uiux" data-project-id="suarakita-up" data-gallery="assets/images/SuaraKita UP!.jpg, assets/images/SuaraKita UP! (2).jpg">
+                        <div class="project-thumb">
+                            <img src="assets/images/SuaraKita UP!.jpg" alt="Pratinjau proyek SuaraKita UP!" loading="lazy" />
+                            <div class="project-thumb-overlay">
+                                <span class="project-index">05</span>
+                                <span class="project-photo-count">2 Foto</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-categories">
+                                <span class="category-pill">UI/UX Design</span>
+                                <span class="category-pill category-pill-soft">Human Computer Interaction</span>
+                            </div>
+                            <h3 class="project-title">SuaraKita UP!</h3>
+                            <p class="project-desc">
+                                Perancangan prototype aplikasi pengaduan dan aspirasi mahasiswa Universitas Paramadina yang menyediakan kategori pengaduan, aspirasi, kritik dan saran, serta pengaduan kekerasan dengan opsi privasi identitas.
+                            </p>
+                            <div class="project-role">
+                                <span class="role-label">Kontribusi:</span>
+                                <span class="role-value">UI/UX Design dan prototype bersama tim</span>
+                            </div>
+                            <div class="project-tools">
+                                <span class="tool-tag">Figma</span>
+                            </div>
+                            <div class="project-card-footer project-card-footer-dual">
+                                <button type="button" class="btn-details" data-open-project="suarakita-up">
+                  <span>View Details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                                <a href="https://suaarakita-up.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project-web">
+                                    <span>Kunjungi Web</span>
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M18 13V19C18 20.1046 17.1046 21 16 21H5C3.89543 21 3 20.1046 3 19V8C3 6.89543 3.89543 6 5 6H11M15 3H21V9M10 14L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                  </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">03 — Kompetensi</span>
+                    <h2 class="section-title">Keahlian &amp; Perangkat</h2>
+                    <p class="section-subtitle">
+                        Kemampuan teknis, desain, dan kolaborasi yang terus saya kembangkan melalui perkuliahan, proyek, dan organisasi.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- UI/UX Design -->
+                    <article class="skill-card reveal" data-delay="40">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 19L19 12L22 15L15 22L12 19Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M18 13L16.5 5.5L2 2L5.5 16.5L13 18L18 13Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M2 2L9.586 9.586" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="11" cy="11" r="2" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+                            </div>
+                            <div>
+                                <span class="skill-index">01</span>
+                                <h3 class="skill-title">UI/UX Design</h3>
+                            </div>
+                        </div>
+                        <ul class="skill-list">
+                            <li class="skill-pill">Figma</li>
+                            <li class="skill-pill">User Research</li>
+                            <li class="skill-pill">Wireframing</li>
+                            <li class="skill-pill">Prototyping</li>
+                        </ul>
+                    </article>
+
+                    <!-- Programming & Development -->
+                    <article class="skill-card reveal" data-delay="100">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M8 9L4 12L8 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 9L20 12L16 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M13.5 6L10.5 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                            </div>
+                            <div>
+                                <span class="skill-index">02</span>
+                                <h3 class="skill-title">Programming &amp; Development</h3>
+                            </div>
+                        </div>
+                        <ul class="skill-list">
+                            <li class="skill-pill">Python</li>
+                            <li class="skill-pill">HTML</li>
+                            <li class="skill-pill">CSS</li>
+                            <li class="skill-pill">JavaScript</li>
+                            <li class="skill-pill">MySQL</li>
+                        </ul>
+                    </article>
+
+                    <!-- Tools -->
+                    <article class="skill-card reveal" data-delay="160">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M8 20H16M12 18V20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                            </div>
+                            <div>
+                                <span class="skill-index">03</span>
+                                <h3 class="skill-title">Tools</h3>
+                            </div>
+                        </div>
+                        <ul class="skill-list">
+                            <li class="skill-pill">Visual Studio Code</li>
+                            <li class="skill-pill">GitHub</li>
+                            <li class="skill-pill">Draw.io</li>
+                            <li class="skill-pill">Figma</li>
+                        </ul>
+                    </article>
+
+                    <!-- Soft Skills -->
+                    <article class="skill-card reveal" data-delay="220">
+                        <div class="skill-card-head">
+                            <div class="skill-icon" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M17 21V19C17 16.7909 15.2091 15 13 15H5C2.79086 15 1 16.7909 1 19V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M23 21V19C22.9986 17.177 21.765 15.5857 20 15.13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M16 3.13C17.7699 3.58317 19.0078 5.17799 19.0078 7.005C19.0078 8.83201 17.7699 10.4268 16 10.88" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                            </div>
+                            <div>
+                                <span class="skill-index">04</span>
+                                <h3 class="skill-title">Soft Skills</h3>
+                            </div>
+                        </div>
+                        <ul class="skill-list">
+                            <li class="skill-pill">Teamwork</li>
+                            <li class="skill-pill">Adaptability</li>
+                            <li class="skill-pill">Research</li>
+                            <li class="skill-pill">Communication</li>
+                            <li class="skill-pill">Problem Solving</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="experience-header">
+                    <div class="section-header reveal">
+                        <span class="section-eyebrow">04 — Latar Belakang</span>
+                        <h2 class="section-title">Pendidikan &amp; Pengalaman Organisasi</h2>
+                    </div>
+
+                    <!-- Interactive Timeline Switcher -->
+                    <div class="timeline-tabs reveal" data-delay="80" role="tablist" aria-label="Filter linimasa pendidikan dan organisasi">
+                        <button type="button" class="timeline-tab active" data-timeline="all" role="tab" aria-selected="true">Semua</button>
+                        <button type="button" class="timeline-tab" data-timeline="education" role="tab" aria-selected="false">Pendidikan</button>
+                        <button type="button" class="timeline-tab" data-timeline="organization" role="tab" aria-selected="false">Organisasi</button>
+                    </div>
+                </div>
+
+                <div class="timeline-layout">
+                    <div class="timeline-track" id="timelineTrack">
+                        <!-- Education 1 -->
+                        <article class="timeline-item reveal" data-type="education">
+                            <div class="timeline-marker" aria-hidden="true">
+                                <span class="marker-dot"></span>
+                            </div>
+                            <div class="timeline-card">
+                                <div class="timeline-meta">
+                                    <span class="timeline-badge badge-edu">Pendidikan</span>
+                                    <span class="timeline-period">September 2024 – Present</span>
+                                </div>
+                                <h3 class="timeline-title">Paramadina University</h3>
+                                <p class="timeline-subtitle">Bachelor of Informatics Engineering · Third-year Student</p>
+                                <div class="timeline-detail-pill">GPA: 3.75/4.00</div>
+                                <p class="timeline-desc">
+                                    Menempuh studi Teknik Informatika dengan fokus ketertarikan pada UI/UX Design, pengembangan aplikasi, Internet of Things (IoT), dan Cybersecurity melalui berbagai proyek akademik.
+                                </p>
+                            </div>
+                        </article>
+
+                        <!-- Organization 1 -->
+                        <article class="timeline-item reveal" data-type="organization">
+                            <div class="timeline-marker" aria-hidden="true">
+                                <span class="marker-dot"></span>
+                            </div>
+                            <div class="timeline-card">
+                                <div class="timeline-meta">
+                                    <span class="timeline-badge badge-org">Organisasi</span>
+                                    <span class="timeline-period">Leadership &amp; Coordination</span>
+                                </div>
+                                <h3 class="timeline-title">Paramora</h3>
+                                <p class="timeline-subtitle">Ketua Divisi Medis</p>
+                                <p class="timeline-desc">
+                                    Memimpin dan mengoordinasikan divisi medis dalam mempersiapkan perlengkapan, pembagian tugas anggota, serta memastikan kesiapsiagaan dukungan kesehatan selama kegiatan berlangsung.
+                                </p>
+                                <div class="timeline-gallery" data-org-gallery="Paramora">
+                                    <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="Lihat foto Paramora 1">
+                                        <img src="assets/images/Paramora.jpg" alt="Dokumentasi organisasi Paramora 1" loading="lazy" />
+                                    </button>
+                                    <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="Lihat foto Paramora 2">
+                                        <img src="assets/images/Paramora (2).jpg" alt="Dokumentasi organisasi Paramora 2" loading="lazy" />
+                                    </button>
+                                    <button type="button" class="timeline-photo-btn" data-org-index="2" aria-label="Lihat foto Paramora 3">
+                                        <img src="assets/images/Paramora (3).jpg" alt="Dokumentasi organisasi Paramora 3" loading="lazy" />
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Organization 2 -->
+                        <article class="timeline-item reveal" data-type="organization">
+                            <div class="timeline-marker" aria-hidden="true">
+                                <span class="marker-dot"></span>
+                            </div>
+                            <div class="timeline-card">
+                                <div class="timeline-meta">
+                                    <span class="timeline-badge badge-org">Organisasi</span>
+                                    <span class="timeline-period">Education Division</span>
+                                </div>
+                                <h3 class="timeline-title">PSC / EDC Mengajar</h3>
+                                <p class="timeline-subtitle">Anggota Divisi Education</p>
+                                <p class="timeline-desc">
+                                    Berkontribusi pada divisi pendidikan dalam menyiapkan materi pembelajaran, mendampingi proses belajar peserta, serta berkolaborasi bersama tim pengajar selama program berjalan.
+                                </p>
+                                <div class="timeline-gallery" data-org-gallery="PSC / EDC Mengajar">
+                                    <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="Lihat foto PSC / EDC Mengajar 1">
+                                        <img src="assets/images/EDC PSC Mengajar.jpg" alt="Dokumentasi organisasi PSC / EDC Mengajar 1" loading="lazy" />
+                                    </button>
+                                    <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="Lihat foto PSC / EDC Mengajar 2">
+                                        <img src="assets/images/EDC PSC Mengajar (2).jpg" alt="Dokumentasi organisasi PSC / EDC Mengajar 2" loading="lazy" />
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Organization 3 -->
+                        <article class="timeline-item reveal" data-type="organization">
+                            <div class="timeline-marker" aria-hidden="true">
+                                <span class="marker-dot"></span>
+                            </div>
+                            <div class="timeline-card">
+                                <div class="timeline-meta">
+                                    <span class="timeline-badge badge-org">Organisasi</span>
+                                    <span class="timeline-period">Medical Support</span>
+                                </div>
+                                <h3 class="timeline-title">Exmazarts</h3>
+                                <p class="timeline-subtitle">Divisi Medis</p>
+                                <p class="timeline-desc">
+                                    Mendukung operasional tim medis dalam menjaga kesiapan pertolongan pertama dan memantau kondisi kesehatan peserta serta panitia selama rangkaian acara.
+                                </p>
+                                <div class="timeline-gallery" data-org-gallery="Exmazarts">
+                                    <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="Lihat foto Exmazarts 1">
+                                        <img src="assets/images/Exmazarts.jpg" alt="Dokumentasi organisasi Exmazarts 1" loading="lazy" />
+                                    </button>
+                                    <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="Lihat foto Exmazarts 2">
+                                        <img src="assets/images/Exmazarts (2).jpg" alt="Dokumentasi organisasi Exmazarts 2" loading="lazy" />
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Education 2 -->
+                        <article class="timeline-item reveal" data-type="education">
+                            <div class="timeline-marker" aria-hidden="true">
+                                <span class="marker-dot"></span>
+                            </div>
+                            <div class="timeline-card">
+                                <div class="timeline-meta">
+                                    <span class="timeline-badge badge-edu">Pendidikan</span>
+                                    <span class="timeline-period">Juli 2021 – Juni 2024</span>
+                                </div>
+                                <h3 class="timeline-title">SMAN 2 Cikarang Selatan</h3>
+                                <p class="timeline-subtitle">Mathematics and Natural Sciences</p>
+                                <p class="timeline-desc">
+                                    Menyelesaikan pendidikan menengah atas pada peminatan Matematika dan Ilmu Pengetahuan Alam sebagai landasan analitis menuju studi Teknik Informatika.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="contact-banner reveal">
+                    <canvas class="butterfly-canvas butterfly-canvas-contact" id="contactButterflyCanvas" aria-hidden="true"></canvas>
+                    <div class="contact-decor" aria-hidden="true"></div>
+                    <div class="contact-content">
+                        <span class="section-eyebrow contact-eyebrow">05 — Mari Terhubung</span>
+                        <h2 class="contact-title">Terbuka untuk Peluang Magang &amp; Kolaborasi</h2>
+                        <p class="contact-desc">
+                            Jika Anda ingin berdiskusi mengenai peluang magang, proyek UI/UX Design, pengembangan web atau kolaborasi teknologi, silakan hubungi saya melalui tautan di bawah ini.
+                        </p>
+
+                        <div class="contact-info-group">
+                            <div class="contact-info-bar">
+                                <div class="contact-email-box">
+                                    <span class="contact-info-label">Email</span>
+                                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hayadamayanti3108@gmail.com&amp;su=Kontak%20dari%20Portofolio%20Haya%20Damayanti" target="_blank" rel="noopener noreferrer" class="contact-email-link">
+                    hayadamayanti3108@gmail.com
+                  </a>
+                                </div>
+                                <button type="button" class="btn-copy-email" id="copyEmailBtn" aria-label="Salin alamat email">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M5 15H4C2.89543 15 2 14.1046 2 13V4C2 2.89543 2.89543 2 4 2H13C14.1046 2 15 2.89543 15 4V5" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                  <span id="copyEmailText">Salin Email</span>
+                </button>
+                            </div>
+
+                            <div class="contact-info-bar">
+                                <div class="contact-email-box">
+                                    <span class="contact-info-label">WhatsApp</span>
+                                    <a href="https://wa.me/6281293801334" target="_blank" rel="noopener noreferrer" class="contact-email-link">
+                    wa.me/6281293801334
+                  </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-actions">
+                            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hayadamayanti3108@gmail.com&amp;su=Kontak%20dari%20Portofolio%20Haya%20Damayanti" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M22 7L13.03 12.7C12.7213 12.8934 12.3643 12.996 12 12.996C11.6357 12.996 11.2787 12.8934 10.97 12.7L2 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                                <span>Send Email</span>
+                            </a>
+
+                            <a href="https://wa.me/6281293801334" target="_blank" rel="noopener noreferrer" class="btn btn-cream-outline">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M21 11.5C21 16.7467 16.7467 21 11.5 21C9.83986 21 8.27973 20.5743 6.9225 19.8266L3 21L4.1734 17.0775C3.42566 15.7203 3 14.1601 3 12.5C3 7.25329 7.25329 3 12.5 3C17.197 3 21 6.80302 21 11.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9.5 9.25C9.5 9.25 10.1 11.65 11.75 13.25C13.4 14.85 15.25 15.25 15.25 15.25L16.35 14.15C16.65 13.85 17.15 13.8 17.5 14.05L18.4 14.65" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                                <span>WhatsApp</span>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/haya-damayanti/" target="_blank" rel="noopener noreferrer" class="btn btn-cream-outline">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+                                <span>Visit LinkedIn</span>
+                            </a>
+
+                            <a href="https://github.com/hayadamayanti-sys" target="_blank" rel="noopener noreferrer" class="btn btn-cream-outline">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.0375 17.6532 15.9731 17.1738 15.811 16.7238C15.6489 16.2738 15.3929 15.8634 15.06 15.52C18.2 15.17 21.5 13.98 21.5 8.52C21.4997 7.12383 20.9627 5.7812 20 4.77C20.4559 3.54851 20.4236 2.19835 19.91 1C19.91 1 18.73 0.65 16 2.48C13.708 1.85882 11.292 1.85882 9 2.48C6.27 0.65 5.09 1 5.09 1C4.57638 2.19835 4.54414 3.54851 5 4.77C4.03013 5.7887 3.49252 7.14346 3.5 8.55C3.5 13.97 6.8 15.16 9.94 15.55C9.611 15.89 9.35726 16.2954 9.19531 16.7399C9.03335 17.1844 8.96681 17.6581 9 18.13V22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                                <span>Visit GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="brand-mark brand-mark-sm" aria-hidden="true">HD</span>
+                <div>
+                    <p class="footer-name">Haya Damayanti</p>
+                    <p class="footer-meta">Teknik Informatika · Universitas Paramadina</p>
+                </div>
+            </div>
+
+            <nav class="footer-nav" aria-label="Navigasi Footer">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <p class="footer-copy">&copy; 2026 Haya Damayanti. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Tutup detail proyek">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+            <div class="modal-body" id="modalContent">
+                <div class="modal-media">
+                    <img id="modalImage" src="" alt="" />
+                    <button type="button" class="modal-gallery-btn modal-gallery-prev is-hidden" id="modalGalleryPrev" aria-label="Foto sebelumnya">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </button>
+                    <button type="button" class="modal-gallery-btn modal-gallery-next is-hidden" id="modalGalleryNext" aria-label="Foto berikutnya">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </button>
+                    <span class="modal-gallery-counter is-hidden" id="modalGalleryCounter">1 / 1</span>
+                </div>
+                <div class="modal-thumbs is-hidden" id="modalThumbs" aria-label="Pilih foto proyek"></div>
+
+                <div class="modal-info">
+                    <div class="modal-categories" id="modalCategories"></div>
+                    <h3 class="modal-title" id="modalTitle"></h3>
+                    <p class="modal-description" id="modalDescription"></p>
+
+                    <div class="modal-meta-grid">
+                        <div class="modal-meta-box">
+                            <span class="modal-meta-label">Kontribusi / Role</span>
+                            <p class="modal-meta-value" id="modalRole"></p>
+                        </div>
+                        <div class="modal-meta-box">
+                            <span class="modal-meta-label">Fokus Proyek</span>
+                            <p class="modal-meta-value" id="modalFocus"></p>
+                        </div>
+                    </div>
+
+                    <div class="modal-section">
+                        <h4 class="modal-section-heading">Poin Utama</h4>
+                        <ul class="modal-highlights" id="modalHighlights"></ul>
+                    </div>
+
+                    <div class="modal-section">
+                        <h4 class="modal-section-heading" id="modalToolsHeading">Teknologi &amp; Tools</h4>
+                        <div class="modal-tools" id="modalTools"></div>
+                    </div>
+
+                    <div class="modal-live-link is-hidden" id="modalLiveLinkBox">
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary modal-web-btn" id="modalLiveLinkBtn">
+                            <span>Kunjungi Website Proyek</span>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M18 13V19C18 20.1046 17.1046 21 16 21H5C3.89543 21 3 20.1046 3 19V8C3 6.89543 3.89543 6 5 6H11M15 3H21V9M10 14L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                        </a>
+                    </div>
+
+                    <div class="modal-footer-nav">
+                        <button type="button" class="modal-nav-btn" id="modalPrevBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Proyek Sebelumnya</span>
+            </button>
+                        <button type="button" class="modal-nav-btn" id="modalNextBtn">
+              <span>Proyek Berikutnya</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Organization Photo Lightbox -->
+    <div class="modal-backdrop" id="photoLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+        <div class="lightbox-dialog" role="document">
+            <button type="button" class="modal-close lightbox-close" id="lightboxCloseBtn" aria-label="Tutup pratinjau foto">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+            <div class="lightbox-media">
+                <img id="lightboxImage" src="" alt="" />
+                <button type="button" class="modal-gallery-btn modal-gallery-prev is-hidden" id="lightboxPrevBtn" aria-label="Foto sebelumnya">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+                <button type="button" class="modal-gallery-btn modal-gallery-next is-hidden" id="lightboxNextBtn" aria-label="Foto berikutnya">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+            </div>
+
+            <div class="lightbox-caption">
+                <p class="lightbox-title" id="lightboxTitle"></p>
+                <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
+        Email berhasil disalin ke clipboard
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
