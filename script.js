@@ -5,10 +5,10 @@
     jiwaplus: {
       id: 'jiwaplus',
       title: 'Redesign Jiwa+',
-      image: 'assets/images/Redesign Jiwa+.jpg',
+      image: 'assets/images/redesign-jiwaplus-1.jpg',
       images: [
-        'assets/images/Redesign Jiwa+.jpg',
-        'assets/images/Redesign Jiwa+ (2).jpg'
+        'assets/images/redesign-jiwaplus-1.jpg',
+        'assets/images/redesign-jiwaplus-2.jpg'
       ],
       imageAlt: 'Pratinjau proyek Redesign Jiwa+',
       categories: ['UI/UX Design', 'Sistem Informasi Manajemen'],
