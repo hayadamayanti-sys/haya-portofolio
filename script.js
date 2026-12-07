@@ -4,13 +4,13 @@
   const PROJECTS_DATA = {
     jiwaplus: {
       id: 'jiwaplus',
-      title: 'Jiwa+ Redesign',
+      title: 'Redesign Jiwa+',
       image: 'assets/images/Redesign Jiwa+.jpg',
       images: [
         'assets/images/Redesign Jiwa+.jpg',
         'assets/images/Redesign Jiwa+ (2).jpg'
       ],
-      imageAlt: 'Pratinjau proyek Jiwa+ Redesign',
+      imageAlt: 'Pratinjau proyek Redesign Jiwa+',
       categories: ['UI/UX Design', 'Sistem Informasi Manajemen'],
       role: 'System Design & Documentation',
       focus: 'Perancangan Ulang Antarmuka & Dokumentasi Sistem',
