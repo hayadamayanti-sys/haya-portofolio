@@ -2288,6 +2288,35 @@ main,
 }
 
 
+/* Project & Organization Date */
+
+.project-date,
+.timeline-date {
+    font-size: 0.72rem;
+    color: #888888;
+    font-weight: 500;
+    margin-top: 4px;
+    margin-bottom: 10px;
+    letter-spacing: 0.2px;
+    line-height: 1.5;
+}
+
+.timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.timeline-date {
+    font-size: 0.72rem;
+    color: #888888;
+    font-weight: 500;
+    margin: 0;
+    white-space: nowrap;
+}
+
+
 /* Justify Text — Project & Organization Descriptions */
 
 .project-desc,
