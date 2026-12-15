@@ -1114,24 +1114,24 @@
 
     function initButterflies() {
         createButterflySystem('heroButterflyCanvas', {
-            count: 16,
+            count: 30,
             sizeMin: 5.5,
-            sizeMax: 9.5,
+            sizeMax: 10,
             speedMin: 0.45,
             speedMax: 1.05,
-            alphaMin: 0.32,
-            alphaMax: 0.62,
+            alphaMin: 0.38,
+            alphaMax: 0.68,
             colors: ['#821616', '#A63A3A', '#D6B77A', '#C47D76']
         });
 
         createButterflySystem('contactButterflyCanvas', {
-            count: 11,
-            sizeMin: 4.5,
-            sizeMax: 7.5,
+            count: 22,
+            sizeMin: 4.8,
+            sizeMax: 8.2,
             speedMin: 0.4,
             speedMax: 0.85,
-            alphaMin: 0.28,
-            alphaMax: 0.55,
+            alphaMin: 0.34,
+            alphaMax: 0.62,
             colors: ['#F7EFE8', '#D6B77A', '#E8B7B0']
         });
     }
