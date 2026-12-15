@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=4" />
 </head>
 
 <body>
@@ -99,6 +99,13 @@
                         <a href="#contact" class="btn btn-secondary">
                             <span>Hubungi Saya</span>
                         </a>
+                        <button type="button" class="btn btn-outline-maroon" data-open-cv>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M14 2V8H20M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Lihat CV</span>
+                        </button>
                     </div>
                 </div>
 
@@ -249,9 +256,9 @@
                             </div>
                             <h3 class="project-title">Redesign Jiwa+</h3>
                             <p class="project-date">September 2025 – Desember 2025</p>
-                            <p class="project-desc">
-                                Jiwa+ merupakan proyek redesign UI/UX aplikasi layanan pemesanan makanan dan minuman yang berfokus pada perbaikan pengalaman pengguna, khususnya dalam proses pemesanan take away. Proyek ini dilatarbelakangi oleh beberapa kendala, seperti status pesanan
-                                yang terkadang berubah menjadi siap diambil sebelum pesanan selesai dibuat serta fitur rating yang belum menyesuaikan jenis pesanan dan metode layanan yang dipilih pengguna. Melalui proyek ini, saya merancang ulang tampilan
+                            <p class="project-desc">Perancangan ulang antarmuka dan dokumentasi sistem aplikasi Jiwa+ dengan fokus pada peningkatan pengalaman pengguna dalam proses pemesanan serta pemberian rating berdasarkan jenis layanan. Jiwa+ merupakan proyek redesign UI/UX
+                                aplikasi layanan pemesanan makanan dan minuman yang berfokus pada perbaikan pengalaman pengguna, khususnya dalam proses pemesanan take away. Proyek ini dilatarbelakangi oleh beberapa kendala, seperti status pesanan yang
+                                terkadang berubah menjadi siap diambil sebelum pesanan selesai dibuat serta fitur rating yang belum menyesuaikan jenis pesanan dan metode layanan yang dipilih pengguna. Melalui proyek ini, saya merancang ulang tampilan
                                 antarmuka aplikasi menggunakan Figma dengan mengembangkan usulan perbaikan alur pemesanan dan fitur rating agar lebih sesuai dengan kebutuhan pengguna. Selain itu, saya juga berkontribusi dalam menyusun materi presentasi
                                 proyek menggunakan Canva untuk menjelaskan permasalahan dan solusi desain yang diusulkan.
                             </p>
@@ -758,6 +765,28 @@
                   </a>
                                 </div>
                             </div>
+
+                            <div class="contact-info-bar">
+                                <div class="contact-email-box">
+                                    <span class="contact-info-label">Curriculum Vitae</span>
+                                    <span class="contact-email-link">CV Haya Damayanti (PDF)</span>
+                                </div>
+                                <div class="contact-cv-actions">
+                                    <button type="button" class="btn-copy-email" data-open-cv aria-label="Lihat pratinjau CV">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                            <path d="M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+                                        </svg>
+                                        <span>Lihat CV</span>
+                                    </button>
+                                    <a href="assets/docs/CV-Haya-Damayanti.pdf" download="CV-Haya-Damayanti.pdf" class="btn-copy-email btn-cv-download" aria-label="Unduh CV dalam format PDF">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                            <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15M7 10L12 15L17 10M12 15V3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                        <span>Unduh</span>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
 
                         <div class="contact-actions">
@@ -930,6 +959,44 @@
                 <p class="lightbox-title" id="lightboxTitle"></p>
                 <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
             </div>
+        </div>
+    </div>
+
+    <!-- CV Preview Modal -->
+    <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle" aria-hidden="true">
+        <div class="cv-modal-dialog" role="document">
+            <div class="cv-modal-header">
+                <div>
+                    <span class="cv-modal-eyebrow">Curriculum Vitae</span>
+                    <h3 class="cv-modal-title" id="cvModalTitle">Haya Damayanti — CV (PDF)</h3>
+                </div>
+                <div class="cv-modal-actions">
+                    <a href="assets/docs/CV-Haya-Damayanti.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-maroon cv-action-btn">
+                        <span>Buka Tab Baru</span>
+                    </a>
+                    <a href="assets/docs/CV-Haya-Damayanti.pdf" download="CV-Haya-Damayanti.pdf" class="btn btn-primary cv-action-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15M7 10L12 15L17 10M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Unduh PDF</span>
+                    </a>
+                    <button type="button" class="modal-close cv-modal-close" id="cvCloseBtn" aria-label="Tutup pratinjau CV">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="cv-frame-wrap">
+                <iframe
+                    src="assets/docs/CV-Haya-Damayanti.pdf#view=FitH"
+                    title="Curriculum Vitae Haya Damayanti"
+                    class="cv-frame"
+                ></iframe>
+            </div>
+            <p class="cv-fallback-note">
+                Jika pratinjau PDF tidak tampil di browser perangkat Anda, gunakan tombol <strong>Buka Tab Baru</strong> atau <strong>Unduh PDF</strong> di atas.
+            </p>
         </div>
     </div>
 

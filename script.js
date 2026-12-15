@@ -182,6 +182,11 @@
     const lightboxTitle = document.getElementById('lightboxTitle');
     const lightboxCounter = document.getElementById('lightboxCounter');
 
+    // CV Modal Elements
+    const cvModal = document.getElementById('cvModal');
+    const cvCloseBtn = document.getElementById('cvCloseBtn');
+    const cvOpenButtons = document.querySelectorAll('[data-open-cv]');
+
     let lightboxItems = [];
     let lightboxTitleText = '';
     let lightboxIndex = 0;
@@ -700,7 +705,9 @@
 
     document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape') {
-            if (photoLightbox && photoLightbox.classList.contains('open')) {
+            if (cvModal && cvModal.classList.contains('open')) {
+                closeCvModal();
+            } else if (photoLightbox && photoLightbox.classList.contains('open')) {
                 closePhotoLightbox();
             } else if (projectModal && projectModal.classList.contains('open')) {
                 closeProjectModal();
@@ -799,6 +806,44 @@
         photoLightbox.addEventListener('click', (event) => {
             if (event.target === photoLightbox) {
                 closePhotoLightbox();
+            }
+        });
+    }
+
+    /* ------------------------------------------------------------------------
+       7c. CV Preview Modal
+       ------------------------------------------------------------------------ */
+    function openCvModal() {
+        if (!cvModal) return;
+        lastFocusedElement = document.activeElement;
+        cvModal.classList.add('open');
+        cvModal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+        if (cvCloseBtn) cvCloseBtn.focus();
+    }
+
+    function closeCvModal() {
+        if (!cvModal || !cvModal.classList.contains('open')) return;
+        cvModal.classList.remove('open');
+        cvModal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+            lastFocusedElement.focus();
+        }
+    }
+
+    cvOpenButtons.forEach((btn) => {
+        btn.addEventListener('click', openCvModal);
+    });
+
+    if (cvCloseBtn) {
+        cvCloseBtn.addEventListener('click', closeCvModal);
+    }
+
+    if (cvModal) {
+        cvModal.addEventListener('click', (event) => {
+            if (event.target === cvModal) {
+                closeCvModal();
             }
         });
     }
