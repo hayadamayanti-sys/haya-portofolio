@@ -909,6 +909,8 @@ main,
     font-size: 1.03rem;
     line-height: 1.78;
     color: var(--dark-brown);
+    text-align: justify;
+    text-justify: inter-word;
 }
 
 .about-paragraph strong {
@@ -943,6 +945,10 @@ main,
     box-shadow: var(--shadow-sm);
 }
 
+.fact-card-wide {
+    grid-column: 1 / -1;
+}
+
 .fact-card-accent {
     background-color: var(--maroon);
     color: var(--warm-cream);
@@ -969,6 +975,10 @@ main,
     font-size: 1.28rem;
     font-weight: 700;
     line-height: 1.25;
+}
+
+.fact-value:first-child {
+    margin-top: 0;
 }
 
 .fact-meta {
@@ -1168,10 +1178,15 @@ main,
 }
 
 .project-desc {
-    margin-top: 10px;
-    font-size: 0.93rem;
+    margin-top: 2px;
+    font-size: 0.92rem;
     line-height: 1.62;
     color: var(--brown-muted);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 6;
+    line-clamp: 6;
+    overflow: hidden;
 }
 
 .project-role {
@@ -1698,7 +1713,7 @@ main,
 .contact-content {
     position: relative;
     z-index: 1;
-    max-width: 780px;
+    max-width: 100%;
 }
 
 .contact-eyebrow {
@@ -1706,6 +1721,7 @@ main,
 }
 
 .contact-title {
+    max-width: 780px;
     font-family: var(--font-display);
     font-size: clamp(1.9rem, 3.5vw, 2.65rem);
     font-weight: 700;
@@ -1792,7 +1808,12 @@ main,
     margin-top: 28px;
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 10px;
+}
+
+.contact-actions .btn {
+    padding: 12px 18px;
+    white-space: nowrap;
 }
 
 

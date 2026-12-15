@@ -10,17 +10,17 @@
                 'assets/images/redesign-jiwaplus-1.jpg',
                 'assets/images/redesign-jiwaplus-2.jpg'
             ],
-            imageAlt: 'Pratinjau proyek Redesign Jiwa+',
-            categories: ['UI/UX Design', 'Sistem Informasi Manajemen'],
+            imageAlt: 'Redesign Jiwa+ project preview',
+            categories: ['UI/UX Design', 'Management Information Systems'],
             role: 'System Design & Documentation',
-            focus: 'Perancangan Ulang Antarmuka & Dokumentasi Sistem',
-            description: 'Perancangan ulang antarmuka dan dokumentasi sistem aplikasi Jiwa+ dengan fokus pada peningkatan pengalaman pengguna dalam proses pemesanan serta pemberian rating berdasarkan jenis layanan.',
+            focus: 'Interface Redesign & System Documentation',
+            description: 'Jiwa+ is a UI/UX interface redesign project for a food and beverage ordering application focused on improving the user experience, particularly in the take-away ordering process. This redesign was motivated by several issues, such as order statuses sometimes changing to ready for pickup before the order was completed and a rating feature that did not yet adapt to the order type and service method selected by users. In this project, I contributed to redesigning the application interface using Figma, including proposing improvements to the ordering flow and rating feature to better match user needs. In addition, I also assisted in compiling system documentation and project presentation materials using Draw.io, Microsoft Word, and Canva.',
             highlights: [
-                'Menyederhanakan alur pemesanan agar pengguna dapat memilih dan memesan layanan dengan lebih jelas.',
-                'Merancang mekanisme pemberian rating yang dibedakan berdasarkan jenis layanan yang digunakan.',
-                'Menyusun dokumentasi sistem dan diagram alur untuk mendukung struktur Sistem Informasi Manajemen.'
+                'Simplified the ordering flow so users can choose and order services more clearly.',
+                'Designed a rating mechanism differentiated by the type of service used.',
+                'Compiled system documentation and flow diagrams to support the Management Information Systems structure.'
             ],
-            toolsHeading: 'Teknologi & Tools',
+            toolsHeading: 'Technology & Tools',
             tools: ['Figma', 'Draw.io', 'Microsoft Word', 'Canva']
         },
         photohunt: {
@@ -39,84 +39,86 @@
                 'assets/images/Photohunt Beranda 2 (8).jpg',
                 'assets/images/Photohunt Riwayat Reservasi.jpg'
             ],
-            imageAlt: 'Pratinjau proyek PhotoHunt',
-            categories: ['UI/UX Design', 'Rekayasa Perangkat Lunak'],
-            role: 'UI/UX Design dan perancangan fitur',
-            focus: 'Aplikasi Pemesanan Photobooth & Photostudio',
-            description: 'Perancangan aplikasi pemesanan photobooth dan photostudio yang membantu pengguna melakukan registrasi, reservasi, pembayaran, melihat riwayat pemesanan, pembatalan, berkomunikasi dengan Mitra, dan AI untuk mencari Photobooth dan Photostudio terdekat dari lokasi pengguna.',
+            imageAlt: 'PhotoHunt project preview',
+            categories: ['UI/UX Design', 'Software Engineering'],
+            role: 'UI/UX Design & Feature Design',
+            focus: 'Photobooth & Photostudio Booking Application',
+            description: 'PhotoHunt is a website design project for photobooth and photostudio reservation services aimed at helping users book and manage reservations online with ease. The website is designed with various features supporting the reservation process, ranging from payment, booking history, and reservation detail information to order cancellation and rating submission. In this project, I contributed as a UI/UX Designer by designing the user interface and user flows for several website features using Figma. I was also involved in preparing the final project report using Microsoft Word to document the design outcomes.',
             highlights: [
-                'Merancang alur registrasi, pemilihan jadwal, dan reservasi photobooth maupun photostudio.',
-                'Menyediakan tampilan proses pembayaran, riwayat pemesanan, dan fitur pembatalan yang terstruktur.',
-                'Menghadirkan fitur komunikasi dengan Mitra serta dukungan AI untuk menemukan lokasi Photobooth dan Photostudio terdekat.'
+                'Designed registration, schedule selection, and reservation flows for photobooth and photostudio services.',
+                'Provided structured views for payment processing, booking history, and cancellation features.',
+                'Introduced partner communication features and AI support to find the nearest Photobooth and Photostudio locations.'
             ],
-            toolsHeading: 'Teknologi & Tools',
+            toolsHeading: 'Technology & Tools',
             tools: ['Figma']
         },
         'mua-smart-suitcase': {
             id: 'mua-smart-suitcase',
-            title: 'MUA Booking Website & Smart Suitcase',
+            title: 'Technology Innovation',
             image: 'assets/images/MUA Booking Website & Smart Suitcase.jpg',
             images: [
                 'assets/images/MUA Booking Website & Smart Suitcase.jpg',
                 'assets/images/MUA Booking Website & Smart Suitcase (2).jpg'
             ],
             liveUrl: 'https://nichanissamua.vercel.app/',
-            liveLabel: 'Kunjungi Website MUA Booking',
-            imageAlt: 'Pratinjau proyek MUA Booking Website dan Smart Suitcase',
+            liveLabel: 'Visit MUA Booking Website',
+            imageAlt: 'Technology Innovation (MUA Booking Website & Smart Suitcase) project preview',
             categories: ['Web Development', 'Innovation & Technology'],
             role: 'Web Development, Product & Prototype Development (Team Project)',
-            focus: 'Website Jasa MUA & Prototipe Koper Pintar',
-            description: 'Pengembangan website jasa Makeup Artist untuk memperkenalkan layanan, menampilkan portofolio hasil makeup, konsultasi, dan reservasi online yang terhubung dengan konsep serta prototipe koper pintar (Smart Suitcase) untuk pengalaman penggunaan yang lebih praktis.',
+            focus: 'MUA Service Website & Smart Suitcase Prototype',
+            description: 'MUA Booking is a website development project designed to help a Makeup Artist (MUA) showcase their services and manage prospective client needs online. The website provides a platform to display makeup portfolios, share service information, facilitate consultations, and streamline the reservation process. In this project, I contributed as a Web Developer by helping build the website using HTML, CSS, and JavaScript, refining its layout and functionality, and managing the codebase via GitHub. In addition, I was involved in the Smart Suitcase project, which focused on designing and building a smart luggage prototype as a technology-based product innovation. Both projects provided hands-on experience in web development, prototyping, and team collaboration to turn ideas into tangible products.',
             highlights: [
-                'Menyajikan informasi jasa Makeup Artist, galeri portofolio, serta alur konsultasi dan reservasi online.',
-                'Mengembangkan konsep dan prototipe koper pintar (Smart Suitcase) yang saling terhubung untuk mendukung kepraktisan penggunaan.',
-                'Dikembangkan bersama tim menggunakan HTML, CSS, JavaScript, GitHub, Visual Studio Code, dan AI Tools.'
+                'Presented Makeup Artist service information, portfolio gallery, as well as consultation and online booking flows.',
+                'Developed the concept and prototype of an interconnected Smart Suitcase to support practical usage.',
+                'Built collaboratively as a team using HTML, CSS, JavaScript, GitHub, Visual Studio Code, and AI Tools.'
             ],
-            toolsHeading: 'Teknologi & Tools',
+            toolsHeading: 'Technology & Tools',
             tools: ['HTML', 'CSS', 'JavaScript', 'GitHub', 'Visual Studio Code', 'AI Tools']
         },
         'iot-transjakarta': {
             id: 'iot-transjakarta',
             title: 'IoT TransJakarta',
-            image: 'assets/images/IoT TransJakarta.jpg',
+            image: 'assets/images/iot transjakarta (3).jpg',
             images: [
+                'assets/images/iot transjakarta (3).jpg',
+                'assets/images/iot transjakarta (4).jpg',
                 'assets/images/IoT TransJakarta.jpg',
                 'assets/images/IoT TransJakarta (2).jpg'
             ],
-            imageAlt: 'Pratinjau proyek IoT TransJakarta',
+            imageAlt: 'IoT TransJakarta project preview',
             categories: ['Internet of Things'],
-            role: 'Konsep, desain contoh, dan dokumentasi proyek secara mandiri',
-            focus: 'Konsep Sensor Deteksi Jalan Berlubang',
-            description: 'Pengembangan konsep pemanfaatan teknologi sensor untuk mendeteksi kondisi jalan berlubang dan mendukung pemantauan permasalahan transportasi.',
+            role: 'Concept, Sample Design, and Independent Project Documentation',
+            focus: 'Pothole Detection Sensor Concept',
+            description: 'The IoT TransJakarta project is an Internet of Things (IoT)-based pothole detection system concept aimed at helping monitor road conditions along public transportation routes. This project was developed in response to road damage issues that can disrupt travel comfort and safety. The system is designed to utilize sensor technology to detect road conditions, which was then developed into an IoT-based solution concept. In this project, I developed the idea, designed the concept and system workflow, created sample visual designs to illustrate the implementation of the solution, and compiled the project documentation independently using Microsoft Word.',
             highlights: [
-                'Merancang konsep pemanfaatan sensor IoT untuk mengenali kondisi jalan berlubang di jalur transportasi.',
-                'Menyusun desain contoh alur kerja sistem untuk mendukung pemantauan permasalahan transportasi.',
-                'Mendokumentasikan keseluruhan konsep dan rancangan proyek secara mandiri.'
+                'Designed an IoT sensor concept to identify potholes along public transportation routes.',
+                'Created sample system workflow designs to support transportation issue monitoring.',
+                'Documented the entire concept and project design independently.'
             ],
-            toolsHeading: 'Ruang Lingkup Proyek',
-            tools: ['Konsep Sensor IoT', 'Desain Contoh', 'Dokumentasi Mandiri']
+            toolsHeading: 'Project Scope',
+            tools: ['IoT Sensor Concept', 'Sample Design', 'Independent Documentation']
         },
         'suarakita-up': {
             id: 'suarakita-up',
             title: 'SuaraKita UP!',
-            image: 'assets/images/SuaraKita UP!.jpg',
+            image: 'assets/images/SuaraKita UP! (2).jpg',
             images: [
-                'assets/images/SuaraKita UP!.jpg',
-                'assets/images/SuaraKita UP! (2).jpg'
+                'assets/images/SuaraKita UP! (2).jpg',
+                'assets/images/SuaraKita UP!.jpg'
             ],
             liveUrl: 'https://suaarakita-up.vercel.app/',
-            liveLabel: 'Kunjungi Website SuaraKita UP!',
-            imageAlt: 'Pratinjau proyek SuaraKita UP!',
+            liveLabel: 'Visit SuaraKita UP! Website',
+            imageAlt: 'SuaraKita UP! project preview',
             categories: ['UI/UX Design', 'Human Computer Interaction'],
-            role: 'UI/UX Design dan prototype bersama tim',
-            focus: 'Aplikasi Pengaduan & Aspirasi Mahasiswa',
-            description: 'Perancangan prototype aplikasi pengaduan dan aspirasi mahasiswa Universitas Paramadina yang menyediakan kategori pengaduan, aspirasi, kritik dan saran, serta pengaduan kekerasan dengan opsi privasi identitas.',
+            role: 'Collaborative UI/UX Design & Prototyping',
+            focus: 'Student Complaint & Aspiration Application',
+            description: 'SuaraKita UP! is an application and web-based digital platform designed to make it easier for Paramadina University students to submit campus-related complaints, aspirations, critiques, and suggestions. The platform integrates complaint reporting services to the PPKPT Task Force (Task Force for the Prevention and Handling of Violence in Higher Education Environments) as well as aspiration and complaint submissions through SEMA (Student Union). Students can submit reports by issue category, such as complaints, aspirations, critiques and suggestions, and violence reports. In addition, an identity confidentiality option is available to give students a sense of safety and comfort when submitting reports.',
             highlights: [
-                'Menyediakan kategori laporan yang jelas: pengaduan, aspirasi, kritik dan saran, serta pengaduan kekerasan.',
-                'Menghadirkan opsi privasi identitas untuk menjaga rasa aman mahasiswa saat menyampaikan laporan.',
-                'Dirancang dengan pendekatan Human Computer Interaction dalam bentuk prototype interaktif di Figma.'
+                'Provided clear report categories: complaints, aspirations, critiques & suggestions, and harassment/violence reports.',
+                'Included identity privacy options to help students feel safe when submitting reports.',
+                'Designed with a Human-Computer Interaction approach as an interactive prototype in Figma.'
             ],
-            toolsHeading: 'Teknologi & Tools',
+            toolsHeading: 'Technology & Tools',
             tools: ['Figma']
         }
     };
@@ -308,7 +310,7 @@
             navToggle.getAttribute('aria-expanded') !== 'true';
 
         navToggle.setAttribute('aria-expanded', String(isOpen));
-        navToggle.setAttribute('aria-label', isOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+        navToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
         mobileDrawer.classList.toggle('open', isOpen);
         mobileDrawer.setAttribute('aria-hidden', String(!isOpen));
     }
@@ -566,11 +568,11 @@
                     const btn = document.createElement('button');
                     btn.type = 'button';
                     btn.className = 'modal-thumb-btn';
-                    btn.setAttribute('aria-label', `Tampilkan foto ${idx + 1} untuk ${project.title}`);
+                    btn.setAttribute('aria-label', `Show photo ${idx + 1} for ${project.title}`);
 
                     const img = document.createElement('img');
                     img.src = src;
-                    img.alt = `${project.title} - Foto ${idx + 1}`;
+                    img.alt = `${project.title} - Photo ${idx + 1}`;
                     btn.appendChild(img);
 
                     btn.addEventListener('click', () => updateModalGallerySlide(idx));
@@ -614,7 +616,7 @@
                 modalLiveLinkBtn.href = project.liveUrl;
                 const labelSpan = modalLiveLinkBtn.querySelector('span');
                 if (labelSpan) {
-                    labelSpan.textContent = project.liveLabel || 'Kunjungi Website';
+                    labelSpan.textContent = project.liveLabel || 'Visit Website';
                 }
                 modalLiveLinkBox.classList.remove('is-hidden');
             } else {
@@ -775,7 +777,7 @@
     }
 
     document.querySelectorAll('.timeline-gallery').forEach((gallery) => {
-        const title = gallery.dataset.orgGallery || 'Dokumentasi Organisasi';
+        const title = gallery.dataset.orgGallery || 'Organization Documentation';
         const buttons = gallery.querySelectorAll('.timeline-photo-btn');
         const items = Array.from(buttons).map((btn) => {
             const img = btn.querySelector('img');
@@ -908,14 +910,14 @@
             }
 
             if (copyEmailText) {
-                copyEmailText.textContent = 'Tersalin!';
+                copyEmailText.textContent = 'Copied!';
                 window.setTimeout(() => {
-                    copyEmailText.textContent = 'Salin Email';
+                    copyEmailText.textContent = 'Copy Email';
                 }, 2000);
             }
-            showToast('Email hayadamayanti3108@gmail.com berhasil disalin');
+            showToast('Email hayadamayanti3108@gmail.com copied to clipboard');
         } catch {
-            showToast('Silakan salin manual: hayadamayanti3108@gmail.com');
+            showToast('Please copy manually: hayadamayanti3108@gmail.com');
         }
     }
 
