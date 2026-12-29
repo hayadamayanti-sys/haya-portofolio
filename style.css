@@ -1266,7 +1266,7 @@ main,
 
 .projects-section {
     padding-block: var(--section-space-y);
-    background-color: rgba(247, 239, 232, 0.68);
+    background-color: rgba(252, 248, 244, 0.82);
     border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -1587,7 +1587,7 @@ main,
     flex-direction: column;
     justify-content: center;
     padding-block: var(--section-space-y);
-    background-color: rgba(252, 248, 244, 0.82);
+    background-color: rgba(247, 239, 232, 0.68);
     border-bottom: 1px solid var(--border-subtle);
 }
 
