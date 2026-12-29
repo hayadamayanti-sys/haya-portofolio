@@ -146,9 +146,6 @@
     const filterButtons = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card');
 
-    const timelineTabs = document.querySelectorAll('.timeline-tab');
-    const timelineItems = document.querySelectorAll('.timeline-item');
-
     const copyEmailBtn = document.getElementById('copyEmailBtn');
     const copyEmailText = document.getElementById('copyEmailText');
     const toast = document.getElementById('toast');
@@ -184,9 +181,14 @@
     const lightboxTitle = document.getElementById('lightboxTitle');
     const lightboxCounter = document.getElementById('lightboxCounter');
 
-    // CV Modal Elements
+    // CV & Document Modal Elements
     const cvModal = document.getElementById('cvModal');
     const cvCloseBtn = document.getElementById('cvCloseBtn');
+    const cvModalEyebrow = document.getElementById('cvModalEyebrow');
+    const cvModalTitle = document.getElementById('cvModalTitle');
+    const cvModalOpenTab = document.getElementById('cvModalOpenTab');
+    const cvModalDownload = document.getElementById('cvModalDownload');
+    const cvFrame = document.getElementById('cvFrame');
     const cvOpenButtons = document.querySelectorAll('[data-open-cv]');
 
     let lightboxItems = [];
@@ -813,10 +815,31 @@
     }
 
     /* ------------------------------------------------------------------------
-       7c. CV Preview Modal
+       7c. CV & Certificate Document Preview Modal
        ------------------------------------------------------------------------ */
-    function openCvModal() {
+    function openCvModal(trigger) {
         if (!cvModal) return;
+
+        const docSrc = (trigger && trigger.dataset.docSrc) || 'assets/docs/CV-Haya-Damayanti.pdf';
+        const docEyebrow = (trigger && trigger.dataset.docEyebrow) || 'Curriculum Vitae';
+        const docTitle = (trigger && trigger.dataset.docTitle) || 'Haya Damayanti — CV (PDF)';
+        const docDownload = (trigger && trigger.dataset.docDownload) || 'CV-Haya-Damayanti.pdf';
+
+        if (cvModalEyebrow) cvModalEyebrow.textContent = docEyebrow;
+        if (cvModalTitle) cvModalTitle.textContent = docTitle;
+        if (cvModalOpenTab) cvModalOpenTab.href = docSrc;
+        if (cvModalDownload) {
+            cvModalDownload.href = docSrc;
+            cvModalDownload.setAttribute('download', docDownload);
+        }
+        if (cvFrame) {
+            const targetFrameSrc = `${docSrc}#view=FitH`;
+            if (cvFrame.getAttribute('src') !== targetFrameSrc) {
+                cvFrame.setAttribute('src', targetFrameSrc);
+            }
+            cvFrame.title = docTitle;
+        }
+
         lastFocusedElement = document.activeElement;
         cvModal.classList.add('open');
         cvModal.setAttribute('aria-hidden', 'false');
@@ -835,7 +858,7 @@
     }
 
     cvOpenButtons.forEach((btn) => {
-        btn.addEventListener('click', openCvModal);
+        btn.addEventListener('click', () => openCvModal(btn));
     });
 
     if (cvCloseBtn) {
@@ -851,25 +874,16 @@
     }
 
     /* ------------------------------------------------------------------------
-       8. Timeline Tabs (Education & Organization)
+       8. Organization Card Read More / Show Less Toggle
        ------------------------------------------------------------------------ */
-    timelineTabs.forEach((tab) => {
-        tab.addEventListener('click', () => {
-            const target = tab.dataset.timeline || 'all';
-
-            timelineTabs.forEach((item) => {
-                const isSelected = item === tab;
-                item.classList.toggle('active', isSelected);
-                item.setAttribute('aria-selected', String(isSelected));
-            });
-
-            timelineItems.forEach((entry) => {
-                const show = target === 'all' || entry.dataset.type === target;
-                entry.classList.toggle('is-hidden', !show);
-                if (show) {
-                    entry.classList.add('in-view');
-                }
-            });
+    document.querySelectorAll('.btn-org-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const card = btn.closest('.org-card');
+            const desc = card ? card.querySelector('.org-desc') : null;
+            if (!desc) return;
+            const expanded = desc.classList.toggle('is-expanded');
+            btn.setAttribute('aria-expanded', String(expanded));
+            btn.textContent = expanded ? 'Show less' : 'Read more';
         });
     });
 
@@ -1137,6 +1151,94 @@
     }
 
     /* ------------------------------------------------------------------------
+       10b. Home–About Interactive Ribbon Strip
+       ------------------------------------------------------------------------ */
+    function initHomeAboutRibbon() {
+        const ribbon = document.getElementById('homeAboutRibbon');
+        if (!ribbon) return;
+
+        ribbon.addEventListener(
+            'mousemove',
+            (event) => {
+                const rect = ribbon.getBoundingClientRect();
+                if (rect.width > 0) {
+                    const pct = Math.max(0, Math.min(100, ((event.clientX - rect.left) / rect.width) * 100));
+                    ribbon.style.setProperty('--glow-x', `${pct.toFixed(1)}%`);
+                }
+            },
+            { passive: true }
+        );
+
+        ribbon.querySelectorAll('.ribbon-chip').forEach((chip) => {
+            chip.addEventListener('click', () => {
+                const filter = chip.dataset.ribbonFilter;
+                if (filter) {
+                    applyProjectFilter(filter);
+                }
+
+                const targetSelector = chip.dataset.ribbonTarget;
+                const targetEl = targetSelector ? document.querySelector(targetSelector) : null;
+                if (targetEl) {
+                    targetEl.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    }
+
+    /* ------------------------------------------------------------------------
+       10c. Portrait 3D Tilt & Card Gold Spotlight
+       ------------------------------------------------------------------------ */
+    function initPortraitTilt() {
+        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const wrapper = document.querySelector('.portrait-wrapper');
+        const card = document.getElementById('portraitCard');
+        const badge = wrapper ? wrapper.querySelector('.portrait-badge') : null;
+        if (prefersReduced || !wrapper || !card) return;
+
+        wrapper.addEventListener('mousemove', (event) => {
+            const rect = wrapper.getBoundingClientRect();
+            if (!rect.width || !rect.height) return;
+            const normX = (event.clientX - rect.left) / rect.width - 0.5;
+            const normY = (event.clientY - rect.top) / rect.height - 0.5;
+
+            const rotateY = (normX * 11).toFixed(2);
+            const rotateX = (-normY * 11).toFixed(2);
+            card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.015, 1.015)`;
+            card.style.setProperty('--sheen-x', `${((normX + 0.5) * 100).toFixed(1)}%`);
+            card.style.setProperty('--sheen-y', `${((normY + 0.5) * 100).toFixed(1)}%`);
+
+            if (badge) {
+                badge.style.transform = `translate3d(${(-normX * 10).toFixed(1)}px, ${(-normY * 8).toFixed(1)}px, 0)`;
+            }
+        });
+
+        wrapper.addEventListener('mouseleave', () => {
+            card.style.transform = '';
+            if (badge) {
+                badge.style.transform = '';
+            }
+        });
+    }
+
+    function initCardSpotlights() {
+        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced) return;
+
+        const cards = document.querySelectorAll('.project-card, .cert-card, .org-card');
+        cards.forEach((card) => {
+            card.addEventListener(
+                'mousemove',
+                (event) => {
+                    const rect = card.getBoundingClientRect();
+                    card.style.setProperty('--spot-x', `${(event.clientX - rect.left).toFixed(1)}px`);
+                    card.style.setProperty('--spot-y', `${(event.clientY - rect.top).toFixed(1)}px`);
+                },
+                { passive: true }
+            );
+        });
+    }
+
+    /* ------------------------------------------------------------------------
        11. Back to Top
        ------------------------------------------------------------------------ */
     if (backToTopBtn) {
@@ -1153,6 +1255,9 @@
     initScrollReveal();
     initInteractiveBackground();
     initButterflies();
+    initHomeAboutRibbon();
+    initPortraitTilt();
+    initCardSpotlights();
     updateScrollUI();
     window.addEventListener('scroll', updateScrollUI, { passive: true });
 })();

@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=7" />
+    <link rel="stylesheet" href="style.css?v=14" />
 </head>
 
 <body>
@@ -123,6 +123,7 @@
                 The photo will automatically replace this monogram card.
               -->
                             <img src="assets/images/profile.jpg" alt="Profile photo of Haya Damayanti" class="portrait-image is-hidden" id="portraitImage" />
+                            <div class="portrait-sheen" aria-hidden="true"></div>
 
                             <div class="portrait-placeholder" id="portraitPlaceholder">
                                 <div class="placeholder-top">
@@ -133,12 +134,77 @@
                                 </div>
                                 <div class="placeholder-info">
                                     <p class="placeholder-name">Haya Damayanti</p>
-                                    <p class="placeholder-role">UI/UX Design &amp; Tech Enthusiast</p>
+                                    <p class="placeholder-role">UI/UX Design</p>
                                     <p class="placeholder-hint">Photo Slot: <code>assets/images/profile.jpg</code></p>
                                 </div>
                             </div>
                         </div>
+
+                        <div class="portrait-badge" aria-hidden="true">
+                            <span class="portrait-badge-dot"></span>
+                            <span>UI/UX Design</span>
+                        </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Ribbon Strip (Home - About) -->
+        <section class="ribbon-strip" id="homeAboutRibbon" aria-label="Areas of interest and skills">
+            <div class="ribbon-sheen" aria-hidden="true"></div>
+            <div class="ribbon-glow" aria-hidden="true"></div>
+            <div class="ribbon-track" id="ribbonTrack">
+                <div class="ribbon-group">
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#projects" data-ribbon-filter="uiux"><span class="chip-dot" aria-hidden="true"></span>UI/UX Design</button>
+                    <span class="ribbon-sep ribbon-sep-butterfly" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 10.5C9.4 5.2 4.2 3.8 3.2 7.2C2.4 9.8 5.8 11.8 9.2 12.2C5.6 13 3.5 15.6 4.8 18C6 20.2 9.8 18.8 12 14.5C14.2 18.8 18 20.2 19.2 18C20.5 15.6 18.4 13 14.8 12.2C18.2 11.8 21.6 9.8 20.8 7.2C19.8 3.8 14.6 5.2 12 10.5Z" fill="currentColor" opacity="0.32" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                    </span>
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#skills"><span class="chip-dot" aria-hidden="true"></span>User Research</button>
+                    <span class="ribbon-sep" aria-hidden="true">&#10022;</span>
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#skills"><span class="chip-dot" aria-hidden="true"></span>Wireframing &amp; Prototyping</button>
+                    <span class="ribbon-sep ribbon-sep-diamond" aria-hidden="true">&#9670;</span>
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#projects" data-ribbon-filter="web"><span class="chip-dot" aria-hidden="true"></span>Web Development</button>
+                    <span class="ribbon-sep ribbon-sep-butterfly" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 10.5C9.4 5.2 4.2 3.8 3.2 7.2C2.4 9.8 5.8 11.8 9.2 12.2C5.6 13 3.5 15.6 4.8 18C6 20.2 9.8 18.8 12 14.5C14.2 18.8 18 20.2 19.2 18C20.5 15.6 18.4 13 14.8 12.2C18.2 11.8 21.6 9.8 20.8 7.2C19.8 3.8 14.6 5.2 12 10.5Z" fill="currentColor" opacity="0.32" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                    </span>
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#skills"><span class="chip-dot" aria-hidden="true"></span>Figma &amp; Design Tools</button>
+                    <span class="ribbon-sep" aria-hidden="true">&#10022;</span>
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#projects" data-ribbon-filter="iot-tech"><span class="chip-dot" aria-hidden="true"></span>Internet of Things</button>
+                    <span class="ribbon-sep ribbon-sep-diamond" aria-hidden="true">&#9670;</span>
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#about"><span class="chip-dot" aria-hidden="true"></span>Cybersecurity</button>
+                    <span class="ribbon-sep ribbon-sep-butterfly" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 10.5C9.4 5.2 4.2 3.8 3.2 7.2C2.4 9.8 5.8 11.8 9.2 12.2C5.6 13 3.5 15.6 4.8 18C6 20.2 9.8 18.8 12 14.5C14.2 18.8 18 20.2 19.2 18C20.5 15.6 18.4 13 14.8 12.2C18.2 11.8 21.6 9.8 20.8 7.2C19.8 3.8 14.6 5.2 12 10.5Z" fill="currentColor" opacity="0.32" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                    </span>
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#experience"><span class="chip-dot" aria-hidden="true"></span>Leadership &amp; Teamwork</button>
+                    <span class="ribbon-sep" aria-hidden="true">&#10022;</span>
+                    <button type="button" class="ribbon-chip" data-ribbon-target="#skills"><span class="chip-dot" aria-hidden="true"></span>Problem Solving</button>
+                    <span class="ribbon-sep ribbon-sep-diamond" aria-hidden="true">&#9670;</span>
+                </div>
+                <div class="ribbon-group" aria-hidden="true">
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#projects" data-ribbon-filter="uiux"><span class="chip-dot"></span>UI/UX Design</button>
+                    <span class="ribbon-sep ribbon-sep-butterfly">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 10.5C9.4 5.2 4.2 3.8 3.2 7.2C2.4 9.8 5.8 11.8 9.2 12.2C5.6 13 3.5 15.6 4.8 18C6 20.2 9.8 18.8 12 14.5C14.2 18.8 18 20.2 19.2 18C20.5 15.6 18.4 13 14.8 12.2C18.2 11.8 21.6 9.8 20.8 7.2C19.8 3.8 14.6 5.2 12 10.5Z" fill="currentColor" opacity="0.32" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                    </span>
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#skills"><span class="chip-dot"></span>User Research</button>
+                    <span class="ribbon-sep">&#10022;</span>
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#skills"><span class="chip-dot"></span>Wireframing &amp; Prototyping</button>
+                    <span class="ribbon-sep ribbon-sep-diamond">&#9670;</span>
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#projects" data-ribbon-filter="web"><span class="chip-dot"></span>Web Development</button>
+                    <span class="ribbon-sep ribbon-sep-butterfly">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 10.5C9.4 5.2 4.2 3.8 3.2 7.2C2.4 9.8 5.8 11.8 9.2 12.2C5.6 13 3.5 15.6 4.8 18C6 20.2 9.8 18.8 12 14.5C14.2 18.8 18 20.2 19.2 18C20.5 15.6 18.4 13 14.8 12.2C18.2 11.8 21.6 9.8 20.8 7.2C19.8 3.8 14.6 5.2 12 10.5Z" fill="currentColor" opacity="0.32" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                    </span>
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#skills"><span class="chip-dot"></span>Figma &amp; Design Tools</button>
+                    <span class="ribbon-sep">&#10022;</span>
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#projects" data-ribbon-filter="iot-tech"><span class="chip-dot"></span>Internet of Things</button>
+                    <span class="ribbon-sep ribbon-sep-diamond">&#9670;</span>
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#about"><span class="chip-dot"></span>Cybersecurity</button>
+                    <span class="ribbon-sep ribbon-sep-butterfly">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 10.5C9.4 5.2 4.2 3.8 3.2 7.2C2.4 9.8 5.8 11.8 9.2 12.2C5.6 13 3.5 15.6 4.8 18C6 20.2 9.8 18.8 12 14.5C14.2 18.8 18 20.2 19.2 18C20.5 15.6 18.4 13 14.8 12.2C18.2 11.8 21.6 9.8 20.8 7.2C19.8 3.8 14.6 5.2 12 10.5Z" fill="currentColor" opacity="0.32" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                    </span>
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#experience"><span class="chip-dot"></span>Leadership &amp; Teamwork</button>
+                    <span class="ribbon-sep">&#10022;</span>
+                    <button type="button" class="ribbon-chip" tabindex="-1" data-ribbon-target="#skills"><span class="chip-dot"></span>Problem Solving</button>
+                    <span class="ribbon-sep ribbon-sep-diamond">&#9670;</span>
                 </div>
             </div>
         </section>
@@ -547,21 +613,12 @@
         <!-- Education & Experience Section -->
         <section id="experience" class="section experience-section">
             <div class="container">
-                <div class="experience-header">
-                    <div class="section-header reveal">
-                        <span class="section-eyebrow">04 — Background</span>
-                        <h2 class="section-title">Education &amp; Organizational Experience</h2>
-                    </div>
-
-                    <!-- Interactive Timeline Switcher -->
-                    <div class="timeline-tabs reveal" data-delay="80" role="tablist" aria-label="Filter education and organization timeline">
-                        <button type="button" class="timeline-tab active" data-timeline="all" role="tab" aria-selected="true">All</button>
-                        <button type="button" class="timeline-tab" data-timeline="education" role="tab" aria-selected="false">Education</button>
-                        <button type="button" class="timeline-tab" data-timeline="organization" role="tab" aria-selected="false">Organization</button>
-                    </div>
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">04 — Background</span>
+                    <h2 class="section-title">Education, Certifications &amp; Experience</h2>
                 </div>
 
-                <div class="timeline-layout">
+                <div class="timeline-layout" id="timelineLayout">
                     <div class="timeline-track" id="timelineTrack">
                         <!-- Education 1 -->
                         <article class="timeline-item reveal" data-type="education">
@@ -582,90 +639,6 @@
                             </div>
                         </article>
 
-                        <!-- Organization 1 -->
-                        <article class="timeline-item reveal" data-type="organization">
-                            <div class="timeline-marker" aria-hidden="true">
-                                <span class="marker-dot"></span>
-                            </div>
-                            <div class="timeline-card">
-                                <div class="timeline-meta">
-                                    <span class="timeline-badge badge-org">Organization</span>
-                                    <span class="timeline-period">Leadership &amp; Coordination</span>
-                                </div>
-                                <h3 class="timeline-title">Paramora (Paramadina Mosaic Of Radiance)</h3>
-                                <p class="timeline-date">July 2026 – September 2026</p>
-                                <p class="timeline-subtitle">Head of Medical Division</p>
-                                <p class="timeline-desc">
-                                    PARAMORA (Paramadina Mosaic of Radiance) is Paramadina University's new student orientation program designed to introduce the campus environment and help incoming students adapt to university life. Within this event, the Medical Division provides health support and ensures the well-being of participants and committee members throughout the program. I served as Head of the Medical Division, responsible for coordinating team members, preparing medical supplies, and ensuring team readiness to assist participants or committee members needing health care, including accompanying participants who required further hospital treatment. This experience marked my first time leading a division and gave me valuable lessons in leadership, responsibility, coordination, and quick decision-making in urgent situations.
-                                </p>
-                                <div class="timeline-gallery" data-org-gallery="Paramora (Paramadina Mosaic Of Radiance)">
-                                    <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="View Paramora photo 1">
-                                        <img src="assets/images/Paramora.jpg" alt="Paramora organization documentation 1" loading="lazy" />
-                                    </button>
-                                    <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="View Paramora photo 2">
-                                        <img src="assets/images/Paramora (2).jpg" alt="Paramora organization documentation 2" loading="lazy" />
-                                    </button>
-                                    <button type="button" class="timeline-photo-btn" data-org-index="2" aria-label="View Paramora photo 3">
-                                        <img src="assets/images/Paramora (3).jpg" alt="Paramora organization documentation 3" loading="lazy" />
-                                    </button>
-                                </div>
-                            </div>
-                        </article>
-
-                        <!-- Organization 2 -->
-                        <article class="timeline-item reveal" data-type="organization">
-                            <div class="timeline-marker" aria-hidden="true">
-                                <span class="marker-dot"></span>
-                            </div>
-                            <div class="timeline-card">
-                                <div class="timeline-meta">
-                                    <span class="timeline-badge badge-org">Organization</span>
-                                    <span class="timeline-period">Education Division</span>
-                                </div>
-                                <h3 class="timeline-title">PSC (Paramadina Social Care) / EDC Teaching</h3>
-                                <p class="timeline-date">February 2025 – May 2025</p>
-                                <p class="timeline-subtitle">Education Division Member</p>
-                                <p class="timeline-desc">
-                                    Paramadina Social Care (PSC) is an organization dedicated to social and educational initiatives that contribute positively to the community. One of the Education Division's flagship programs is EDC Teaching, an educational program for kindergarten children aimed at creating a fun and interactive learning experience. I participated as an Education Division member by helping teach kindergarten students, preparing learning materials and activities alongside teammates, and interacting directly with the children throughout the sessions. Through this initiative, I contributed to building an engaging learning atmosphere while developing communication, teamwork, and social awareness.
-                                </p>
-                                <div class="timeline-gallery" data-org-gallery="PSC (Paramadina Social Care) / EDC Teaching">
-                                    <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="View PSC / EDC Teaching photo 1">
-                                        <img src="assets/images/EDC PSC Mengajar.jpg" alt="PSC / EDC Teaching organization documentation 1" loading="lazy" />
-                                    </button>
-                                    <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="View PSC / EDC Teaching photo 2">
-                                        <img src="assets/images/EDC PSC Mengajar (2).jpg" alt="PSC / EDC Teaching organization documentation 2" loading="lazy" />
-                                    </button>
-                                </div>
-                            </div>
-                        </article>
-
-                        <!-- Organization 3 -->
-                        <article class="timeline-item reveal" data-type="organization">
-                            <div class="timeline-marker" aria-hidden="true">
-                                <span class="marker-dot"></span>
-                            </div>
-                            <div class="timeline-card">
-                                <div class="timeline-meta">
-                                    <span class="timeline-badge badge-org">Organization</span>
-                                    <span class="timeline-period">Medical Support</span>
-                                </div>
-                                <h3 class="timeline-title">Exmazarts (Expressionism Amazing Arts Paramadina)</h3>
-                                <p class="timeline-date">April 2025 – September 2025</p>
-                                <p class="timeline-subtitle">Medical Division</p>
-                                <p class="timeline-desc">
-                                    EXMAZARTS (Expressionism Amazing Arts Paramadina) is Paramadina University's new student orientation program designed to introduce the campus environment and help incoming students adapt to university life. Within this event, the Medical Division supports the health and safety of participants and committee members by preparing medical supplies and providing first-aid assistance throughout the program. I participated as a Medical Division member by helping prepare medical equipment, administering first aid as needed, and coordinating with fellow division members and organizers to support the smooth running of the event.
-                                </p>
-                                <div class="timeline-gallery" data-org-gallery="Exmazarts (Expressionism Amazing Arts Paramadina)">
-                                    <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="View Exmazarts photo 1">
-                                        <img src="assets/images/Exmazarts.jpg" alt="Exmazarts organization documentation 1" loading="lazy" />
-                                    </button>
-                                    <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="View Exmazarts photo 2">
-                                        <img src="assets/images/Exmazarts (2).jpg" alt="Exmazarts organization documentation 2" loading="lazy" />
-                                    </button>
-                                </div>
-                            </div>
-                        </article>
-
                         <!-- Education 2 -->
                         <article class="timeline-item reveal" data-type="education">
                             <div class="timeline-marker" aria-hidden="true">
@@ -681,6 +654,225 @@
                                 <p class="timeline-desc">
                                     Completed senior high school majoring in Mathematics and Natural Sciences as an analytical foundation toward Informatics Engineering studies.
                                 </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Organizational Experience (2x2 Grid) -->
+                <div class="organization-block" id="organizationBlock">
+                    <div class="certifications-head reveal">
+                        <h3 class="certifications-title">Organizational Experience</h3>
+                        <span class="certifications-count">4 Activities</span>
+                    </div>
+
+                    <div class="org-grid">
+                        <!-- Organization 1 -->
+                        <article class="org-card reveal" data-delay="40">
+                            <div class="timeline-meta">
+                                <span class="timeline-badge badge-org">Organization</span>
+                                <span class="timeline-period">July 2026 – September 2026</span>
+                            </div>
+                            <h4 class="org-title">Paramora (Paramadina Mosaic Of Radiance)</h4>
+                            <p class="org-role">Head of Medical Division · Leadership &amp; Coordination</p>
+                            <p class="org-desc">
+                                PARAMORA (Paramadina Mosaic of Radiance) is Paramadina University's new student orientation program designed to introduce the campus environment and help incoming students adapt to university life. Within this event, the Medical Division provides health support and ensures the well-being of participants and committee members throughout the program. I served as Head of the Medical Division, responsible for coordinating team members, preparing medical supplies, and ensuring team readiness to assist participants or committee members needing health care, including accompanying participants who required further hospital treatment. This experience marked my first time leading a division and gave me valuable lessons in leadership, responsibility, coordination, and quick decision-making in urgent situations.
+                            </p>
+                            <button type="button" class="btn-org-toggle" aria-expanded="false">Read more</button>
+                            <div class="timeline-gallery org-gallery" data-org-gallery="Paramora (Paramadina Mosaic Of Radiance)">
+                                <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="View Paramora photo 1">
+                                    <img src="assets/images/Paramora.jpg" alt="Paramora organization documentation 1" loading="lazy" />
+                                </button>
+                                <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="View Paramora photo 2">
+                                    <img src="assets/images/Paramora (2).jpg" alt="Paramora organization documentation 2" loading="lazy" />
+                                </button>
+                                <button type="button" class="timeline-photo-btn" data-org-index="2" aria-label="View Paramora photo 3">
+                                    <img src="assets/images/Paramora (3).jpg" alt="Paramora organization documentation 3" loading="lazy" />
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Organization 2 -->
+                        <article class="org-card reveal" data-delay="80">
+                            <div class="timeline-meta">
+                                <span class="timeline-badge badge-org">Organization</span>
+                                <span class="timeline-period">February 2025 – May 2025</span>
+                            </div>
+                            <h4 class="org-title">PSC (Paramadina Social Care) / EDC Teaching</h4>
+                            <p class="org-role">Education Division Member</p>
+                            <p class="org-desc">
+                                Paramadina Social Care (PSC) is an organization dedicated to social and educational initiatives that contribute positively to the community. One of the Education Division's flagship programs is EDC Teaching, an educational program for kindergarten children aimed at creating a fun and interactive learning experience. I participated as an Education Division member by helping teach kindergarten students, preparing learning materials and activities alongside teammates, and interacting directly with the children throughout the sessions. Through this initiative, I contributed to building an engaging learning atmosphere while developing communication, teamwork, and social awareness.
+                            </p>
+                            <button type="button" class="btn-org-toggle" aria-expanded="false">Read more</button>
+                            <div class="timeline-gallery org-gallery" data-org-gallery="PSC (Paramadina Social Care) / EDC Teaching">
+                                <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="View PSC / EDC Teaching photo 1">
+                                    <img src="assets/images/EDC PSC Mengajar.jpg" alt="PSC / EDC Teaching organization documentation 1" loading="lazy" />
+                                </button>
+                                <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="View PSC / EDC Teaching photo 2">
+                                    <img src="assets/images/EDC PSC Mengajar (2).jpg" alt="PSC / EDC Teaching organization documentation 2" loading="lazy" />
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Organization 3 -->
+                        <article class="org-card reveal" data-delay="120">
+                            <div class="timeline-meta">
+                                <span class="timeline-badge badge-org">Organization</span>
+                                <span class="timeline-period">April 2025 – September 2025</span>
+                            </div>
+                            <h4 class="org-title">Exmazarts (Expressionism Amazing Arts Paramadina)</h4>
+                            <p class="org-role">Medical Division · Medical Support</p>
+                            <p class="org-desc">
+                                EXMAZARTS (Expressionism Amazing Arts Paramadina) is Paramadina University's new student orientation program designed to introduce the campus environment and help incoming students adapt to university life. Within this event, the Medical Division supports the health and safety of participants and committee members by preparing medical supplies and providing first-aid assistance throughout the program. I participated as a Medical Division member by helping prepare medical equipment, administering first aid as needed, and coordinating with fellow division members and organizers to support the smooth running of the event.
+                            </p>
+                            <button type="button" class="btn-org-toggle" aria-expanded="false">Read more</button>
+                            <div class="timeline-gallery org-gallery" data-org-gallery="Exmazarts (Expressionism Amazing Arts Paramadina)">
+                                <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="View Exmazarts photo 1">
+                                    <img src="assets/images/Exmazarts.jpg" alt="Exmazarts organization documentation 1" loading="lazy" />
+                                </button>
+                                <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="View Exmazarts photo 2">
+                                    <img src="assets/images/Exmazarts (2).jpg" alt="Exmazarts organization documentation 2" loading="lazy" />
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Organization 4 -->
+                        <article class="org-card reveal" data-delay="160">
+                            <div class="timeline-meta">
+                                <span class="timeline-badge badge-org">Organization</span>
+                                <span class="timeline-period">Paramadina Social Care (PSC)</span>
+                            </div>
+                            <h4 class="org-title">Biru Muda – Social Volunteer Program</h4>
+                            <p class="org-role">Social Volunteer</p>
+                            <p class="org-desc">
+                                Biru Muda is an introductory program for new members of Paramadina Social Care (PSC), involving direct participation in community social activities. In this program, I had the opportunity to serve as a volunteer by teaching and sharing knowledge with elementary school children. Through this experience, I developed my communication and teamwork skills while strengthening my sense of social responsibility and community awareness.
+                            </p>
+                            <button type="button" class="btn-org-toggle" aria-expanded="false">Read more</button>
+                            <div class="timeline-gallery org-gallery" data-org-gallery="Biru Muda – Social Volunteer Program">
+                                <button type="button" class="timeline-photo-btn" data-org-index="0" aria-label="View Biru Muda photo 1">
+                                    <img src="assets/images/Biru Muda PSC.jpg" alt="Biru Muda Social Volunteer Program documentation 1" loading="lazy" />
+                                </button>
+                                <button type="button" class="timeline-photo-btn" data-org-index="1" aria-label="View Biru Muda photo 2">
+                                    <img src="assets/images/Biru Muda PSC (2).jpg" alt="Biru Muda Social Volunteer Program documentation 2" loading="lazy" />
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Certifications & Credentials -->
+                <div class="certifications-block" id="certificationsBlock">
+                    <div class="certifications-head reveal">
+                        <h3 class="certifications-title">Certificates</h3>
+                        <span class="certifications-count">3 Certificates</span>
+                    </div>
+
+                    <div class="cert-grid">
+                        <!-- Certificate 1 -->
+                        <article class="cert-card reveal" data-delay="40">
+                            <div class="cert-card-top">
+                                <span class="cert-issuer">IBM SkillsBuild</span>
+                                <span class="cert-code">MDL-563</span>
+                            </div>
+                            <h4 class="cert-title">Classifying Data Using IBM Granite</h4>
+                            <div class="cert-meta">
+                                <span>Completed: 21 May 2025</span>
+                                <span>1 hr 30 mins</span>
+                            </div>
+                            <div class="cert-actions">
+                                <button
+                                    type="button"
+                                    class="btn-cert btn-cert-view"
+                                    data-open-cv
+                                    data-doc-src="assets/docs/IBM-SkillsBuild-MDL-563-Classifying-Data-Using-IBM-Granite.pdf"
+                                    data-doc-eyebrow="IBM SkillsBuild · MDL-563"
+                                    data-doc-title="Classifying Data Using IBM Granite"
+                                    data-doc-download="IBM-SkillsBuild-MDL-563-Classifying-Data-Using-IBM-Granite.pdf"
+                                >
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                        <path d="M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+                                    </svg>
+                                    <span>View Certificate</span>
+                                </button>
+                                <a href="https://skills.yourlearning.ibm.com/certificate/MDL-563" target="_blank" rel="noopener noreferrer" class="btn-cert btn-cert-verify">
+                                    <span>Verify</span>
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                        <path d="M18 13V19C18 20.1046 17.1046 21 16 21H5C3.89543 21 3 20.1046 3 19V8C3 6.89543 3.89543 6 5 6H11M15 3H21V9M10 14L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Certificate 2 -->
+                        <article class="cert-card reveal" data-delay="100">
+                            <div class="cert-card-top">
+                                <span class="cert-issuer">IBM SkillsBuild</span>
+                                <span class="cert-code">MDL-564</span>
+                            </div>
+                            <h4 class="cert-title">Summarizing Data Using IBM Granite</h4>
+                            <div class="cert-meta">
+                                <span>Completed: 21 May 2025</span>
+                                <span>1 hr 30 mins</span>
+                            </div>
+                            <div class="cert-actions">
+                                <button
+                                    type="button"
+                                    class="btn-cert btn-cert-view"
+                                    data-open-cv
+                                    data-doc-src="assets/docs/IBM-SkillsBuild-MDL-564-Summarizing-Data-Using-IBM-Granite.pdf"
+                                    data-doc-eyebrow="IBM SkillsBuild · MDL-564"
+                                    data-doc-title="Summarizing Data Using IBM Granite"
+                                    data-doc-download="IBM-SkillsBuild-MDL-564-Summarizing-Data-Using-IBM-Granite.pdf"
+                                >
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                        <path d="M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+                                    </svg>
+                                    <span>View Certificate</span>
+                                </button>
+                                <a href="https://skills.yourlearning.ibm.com/certificate/MDL-564" target="_blank" rel="noopener noreferrer" class="btn-cert btn-cert-verify">
+                                    <span>Verify</span>
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                        <path d="M18 13V19C18 20.1046 17.1046 21 16 21H5C3.89543 21 3 20.1046 3 19V8C3 6.89543 3.89543 6 5 6H11M15 3H21V9M10 14L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Certificate 3 -->
+                        <article class="cert-card reveal" data-delay="160">
+                            <div class="cert-card-top">
+                                <span class="cert-issuer">IBM SkillsBuild</span>
+                                <span class="cert-code">MDL-565</span>
+                            </div>
+                            <h4 class="cert-title">Data Classification and Summarization Using IBM Granite</h4>
+                            <div class="cert-meta">
+                                <span>Completed: 28 May 2025</span>
+                                <span>3 hrs 30 mins</span>
+                            </div>
+                            <div class="cert-actions">
+                                <button
+                                    type="button"
+                                    class="btn-cert btn-cert-view"
+                                    data-open-cv
+                                    data-doc-src="assets/docs/IBM-SkillsBuild-MDL-565-Data-Classification-and-Summarization-Using-IBM-Granite.pdf"
+                                    data-doc-eyebrow="IBM SkillsBuild · MDL-565"
+                                    data-doc-title="Data Classification and Summarization Using IBM Granite"
+                                    data-doc-download="IBM-SkillsBuild-MDL-565-Data-Classification-and-Summarization-Using-IBM-Granite.pdf"
+                                >
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                        <path d="M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+                                    </svg>
+                                    <span>View Certificate</span>
+                                </button>
+                                <a href="https://skills.yourlearning.ibm.com/certificate/MDL-565" target="_blank" rel="noopener noreferrer" class="btn-cert btn-cert-verify">
+                                    <span>Verify</span>
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                        <path d="M18 13V19C18 20.1046 17.1046 21 16 21H5C3.89543 21 3 20.1046 3 19V8C3 6.89543 3.89543 6 5 6H11M15 3H21V9M10 14L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
                             </div>
                         </article>
                     </div>
@@ -716,15 +908,6 @@
                   </svg>
                   <span id="copyEmailText">Copy Email</span>
                 </button>
-                            </div>
-
-                            <div class="contact-info-bar">
-                                <div class="contact-email-box">
-                                    <span class="contact-info-label">WhatsApp</span>
-                                    <a href="https://wa.me/6281293801334" target="_blank" rel="noopener noreferrer" class="contact-email-link">
-                    wa.me/6281293801334
-                  </a>
-                                </div>
                             </div>
 
                             <div class="contact-info-bar">
@@ -932,25 +1115,25 @@
         </div>
     </div>
 
-    <!-- CV Preview Modal -->
+    <!-- CV & Document Preview Modal -->
     <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle" aria-hidden="true">
         <div class="cv-modal-dialog" role="document">
             <div class="cv-modal-header">
                 <div>
-                    <span class="cv-modal-eyebrow">Curriculum Vitae</span>
+                    <span class="cv-modal-eyebrow" id="cvModalEyebrow">Curriculum Vitae</span>
                     <h3 class="cv-modal-title" id="cvModalTitle">Haya Damayanti — CV (PDF)</h3>
                 </div>
                 <div class="cv-modal-actions">
-                    <a href="assets/docs/CV-Haya-Damayanti.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-maroon cv-action-btn">
+                    <a href="assets/docs/CV-Haya-Damayanti.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-maroon cv-action-btn" id="cvModalOpenTab">
                         <span>Open in New Tab</span>
                     </a>
-                    <a href="assets/docs/CV-Haya-Damayanti.pdf" download="CV-Haya-Damayanti.pdf" class="btn btn-primary cv-action-btn">
+                    <a href="assets/docs/CV-Haya-Damayanti.pdf" download="CV-Haya-Damayanti.pdf" class="btn btn-primary cv-action-btn" id="cvModalDownload">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                             <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15M7 10L12 15L17 10M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                         <span>Download PDF</span>
                     </a>
-                    <button type="button" class="modal-close cv-modal-close" id="cvCloseBtn" aria-label="Close CV preview">
+                    <button type="button" class="modal-close cv-modal-close" id="cvCloseBtn" aria-label="Close document preview">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                             <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                         </svg>
@@ -958,7 +1141,7 @@
                 </div>
             </div>
             <div class="cv-frame-wrap">
-                <iframe src="assets/docs/CV-Haya-Damayanti.pdf#view=FitH" title="Curriculum Vitae Haya Damayanti" class="cv-frame"></iframe>
+                <iframe src="assets/docs/CV-Haya-Damayanti.pdf#view=FitH" title="Document Preview — Haya Damayanti" class="cv-frame" id="cvFrame"></iframe>
             </div>
             <p class="cv-fallback-note">
                 If the PDF preview does not appear in your device's browser, use the <strong>Open in New Tab</strong> or <strong>Download PDF</strong> buttons above.
