@@ -51,6 +51,7 @@
 html {
     scroll-behavior: smooth;
     scroll-padding-top: var(--nav-height);
+    overflow-x: clip;
 }
 
 body {
@@ -61,7 +62,7 @@ body {
     color: var(--dark-brown);
     background-color: var(--warm-cream);
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 body.modal-open {
@@ -675,6 +676,7 @@ main,
 .eyebrow-dot {
     width: 8px;
     height: 8px;
+    flex-shrink: 0;
     border-radius: 50%;
     background-color: var(--maroon);
     box-shadow: 0 0 0 4px rgba(232, 183, 176, 0.65);
@@ -2816,6 +2818,8 @@ main,
     left: 50%;
     bottom: 28px;
     z-index: 150;
+    max-width: calc(100vw - 32px);
+    text-align: center;
     padding: 12px 22px;
     border-radius: var(--radius-pill);
     background-color: var(--dark-brown);
@@ -2921,8 +2925,20 @@ main,
 
 @media (max-width: 768px) {
      :root {
-        --section-space-y: 48px;
-        --section-content-gap: 24px;
+        --section-space-y: 44px;
+        --section-content-gap: 22px;
+    }
+    .container {
+        width: min(100% - 32px, var(--container-max));
+    }
+    .navbar {
+        min-height: 68px;
+    }
+    .brand-name {
+        font-size: 0.98rem;
+    }
+    .brand-sub {
+        font-size: 0.65rem;
     }
     .nav-links {
         display: none;
@@ -2931,26 +2947,74 @@ main,
         display: flex;
     }
     .hero-section {
-        min-height: calc(100svh - var(--nav-height));
-        padding-block: 36px 52px;
+        min-height: auto;
+        padding-block: 28px 40px;
+    }
+    .hero-grid {
+        gap: 32px;
+    }
+    .hero-eyebrow {
+        font-size: 0.68rem;
+        padding: 6px 12px;
+        border-radius: 16px;
+        line-height: 1.4;
+        margin-bottom: 16px;
+    }
+    .hero-title {
+        font-size: clamp(2rem, 8.2vw, 2.75rem);
+        line-height: 1.12;
+    }
+    .hero-lead {
+        margin-top: 16px;
+        font-size: 0.97rem;
+        line-height: 1.62;
+    }
+    .hero-actions {
+        margin-top: 22px;
+        gap: 10px;
+    }
+    .hero-actions .btn {
+        padding: 11px 18px;
+        font-size: 0.9rem;
     }
     .portrait-wrapper {
-        width: min(100%, 340px);
+        width: min(100%, 280px);
         margin-inline: auto;
     }
     .portrait-orbit-one {
-        width: min(88vw, 340px);
-        height: min(88vw, 340px);
+        width: 310px;
+        height: 310px;
     }
     .portrait-orbit-two {
-        width: min(96vw, 384px);
-        height: min(96vw, 384px);
+        width: 344px;
+        height: 344px;
     }
     .portrait-badge {
-        left: 10px;
+        left: 8px;
         bottom: 12px;
         padding: 7px 12px;
         font-size: 0.72rem;
+    }
+    .about-section {
+        padding-block: 36px 44px;
+    }
+    .about-grid {
+        margin-top: 18px;
+        gap: 24px;
+    }
+    .about-paragraph,
+    .project-desc,
+    .timeline-desc,
+    .org-desc {
+        text-align: left;
+        text-justify: auto;
+    }
+    .about-paragraph {
+        font-size: 0.96rem;
+        line-height: 1.7;
+    }
+    .fact-card {
+        padding: 18px;
     }
     .about-facts,
     .skills-grid,
@@ -2960,14 +3024,105 @@ main,
     .modal-meta-grid {
         grid-template-columns: 1fr;
     }
+    .skill-card {
+        padding: 20px;
+    }
+    .skill-pill {
+        padding: 7px 13px;
+        font-size: 0.84rem;
+    }
+    .project-filters {
+        gap: 6px;
+    }
+    .filter-btn {
+        padding: 7px 12px;
+        font-size: 0.82rem;
+    }
+    .project-body {
+        padding: 18px;
+    }
+    .project-title {
+        font-size: 1.28rem;
+    }
+    .timeline-track {
+        padding-left: 24px;
+        gap: 16px;
+    }
+    .timeline-track::before {
+        left: 7px;
+    }
+    .timeline-marker {
+        left: -24px;
+        top: 20px;
+        width: 16px;
+        height: 16px;
+    }
+    .marker-dot {
+        width: 12px;
+        height: 12px;
+    }
+    .timeline-card,
+    .org-card,
+    .cert-card {
+        padding: 18px;
+    }
+    .org-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
     .contact-banner {
-        padding: 34px 24px;
+        padding: 28px 20px;
+    }
+    .contact-title {
+        font-size: 1.65rem;
+    }
+    .contact-desc {
+        font-size: 0.94rem;
+    }
+    .contact-info-group {
+        margin-top: 22px;
+        gap: 12px;
+    }
+    .contact-info-bar {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        padding: 12px 14px;
+        gap: 12px;
+    }
+    .contact-actions {
+        margin-top: 22px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+    .contact-actions .btn {
+        width: 100%;
+        padding: 11px 12px;
+        font-size: 0.86rem;
+        gap: 8px;
+    }
+    .contact-actions .btn:first-child {
+        grid-column: 1 / -1;
+    }
+    .site-footer {
+        padding-block: 28px;
+    }
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    .footer-nav {
+        gap: 10px 16px;
+    }
+    .modal-backdrop {
+        padding: 12px;
     }
     .modal-thumbs {
-        padding: 12px 20px 0;
+        padding: 12px 18px 0;
     }
     .modal-info {
-        padding: 22px 20px 26px;
+        padding: 20px 18px 24px;
     }
     .modal-footer-nav {
         flex-direction: column;
@@ -2986,6 +3141,36 @@ main,
     }
     .cv-fallback-note {
         padding: 10px 16px;
+    }
+    .back-to-top {
+        right: 16px;
+        bottom: 16px;
+        width: 42px;
+        height: 42px;
+    }
+}
+
+@media (max-width: 420px) {
+    .hero-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .hero-actions > :first-child {
+        grid-column: 1 / -1;
+    }
+    .hero-actions .btn {
+        width: 100%;
+        padding: 11px 12px;
+        font-size: 0.86rem;
+    }
+    .project-card-footer-dual {
+        grid-template-columns: 1fr;
+    }
+    .cert-actions {
+        grid-template-columns: 1fr;
+    }
+    .contact-actions {
+        grid-template-columns: 1fr;
     }
 }
 
